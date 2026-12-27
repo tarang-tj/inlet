@@ -13,7 +13,7 @@
         "rule": "overused-font",
         "value": "space grotesk",
         "createdAt": "2026-12-27T07:09:53.111Z",
-        "reason": "Claude: carried over from the Inlet design canvas palette TJ already reviewed; signage-style headings"
+        "reason": "Claude: same exception as 'space grotesk'; Inlet canvas palette TJ already reviewed, signage-style headings"
       }
     ]
   }
