@@ -1,0 +1,6263 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-27T06:23:15Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 540175078,
+  "lat": 47.6222067,
+  "lon": -122.3469022,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "8'6\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 671108843,
+  "lat": 47.6028143,
+  "lon": -122.3243944,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey",
+    "ref": "P1"
+  }
+},
+{
+  "type": "node",
+  "id": 1227579040,
+  "lat": 47.5965838,
+  "lon": -122.3274076,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'9\"",
+    "name": "Uwajimaya Village Underground Lot",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 1783152180,
+  "lat": 47.5984862,
+  "lon": -122.3309842,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "garage",
+    "supervised": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1806641324,
+  "lat": 47.6063095,
+  "lon": -122.3321432,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 1806728000,
+  "lat": 47.6031483,
+  "lon": -122.3245942,
+  "tags": {
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "parking": "multi-storey",
+    "ref": "P1"
+  }
+},
+{
+  "type": "node",
+  "id": 2169291697,
+  "lat": 47.6081947,
+  "lon": -122.3385078,
+  "tags": {
+    "access": "yes",
+    "addr:state": "WA",
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "maxheight": "6'4\"",
+    "name": "Pike Plaza Garage",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 2397446940,
+  "lat": 47.6115509,
+  "lon": -122.3441010,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "2025",
+    "addr:postcode": "98121",
+    "addr:state": "WA",
+    "addr:street": "1st Avenue",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "name": "Market Place Tower",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 2484460268,
+  "lat": 47.6088323,
+  "lon": -122.3423201,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 2484460276,
+  "lat": 47.6090916,
+  "lon": -122.3425605,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 2485617534,
+  "lat": 47.6012233,
+  "lon": -122.3304035,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "117",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "3rd Avenue South",
+    "amenity": "parking_entrance",
+    "maxheight": "8'0\"",
+    "maxheight:signed": "no",
+    "name": "BPC-Frye Garage",
+    "opening_hours": "24/7",
+    "operator": "Butler Parking Corporation",
+    "parking": "multi-storey",
+    "source": "King County GIS;data.seattle.gov",
+    "website": "https://bpcparking.com/public-parking"
+  }
+},
+{
+  "type": "node",
+  "id": 2706253330,
+  "lat": 47.5975182,
+  "lon": -122.3286064,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "554",
+    "addr:postcode": "98134",
+    "addr:state": "WA",
+    "addr:street": "4th Avenue South",
+    "amenity": "parking_entrance",
+    "maxheight": "7'1\"",
+    "name": "Union Station Garage",
+    "parking": "underground",
+    "website": "https://nitze-stagen.com/project/union-station-garage/"
+  }
+},
+{
+  "type": "node",
+  "id": 3006173124,
+  "lat": 47.5977190,
+  "lon": -122.3330995,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "530",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "Occidental Avenue South",
+    "amenity": "parking_entrance",
+    "maxheight": "6'8\"",
+    "parking": "multi-storey",
+    "source:addr:id": "1077253"
+  }
+},
+{
+  "type": "node",
+  "id": 3006177452,
+  "lat": 47.6034068,
+  "lon": -122.3343336,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3394722041,
+  "lat": 47.6229075,
+  "lon": -122.3299009,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "rooftop"
+  }
+},
+{
+  "type": "node",
+  "id": 3400692323,
+  "lat": 47.6026935,
+  "lon": -122.3274604,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 3475862612,
+  "lat": 47.6013478,
+  "lon": -122.3273920,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3611176577,
+  "lat": 47.6088776,
+  "lon": -122.3254764,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'6\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3629468762,
+  "lat": 47.6036173,
+  "lon": -122.3350478,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'6\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3629502458,
+  "lat": 47.6051806,
+  "lon": -122.3329702,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3629502476,
+  "lat": 47.6053053,
+  "lon": -122.3345266,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'0\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3629502477,
+  "lat": 47.6052765,
+  "lon": -122.3345024,
+  "tags": {
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3649292337,
+  "lat": 47.6136504,
+  "lon": -122.3418477,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'2\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3651039445,
+  "lat": 47.5952154,
+  "lon": -122.3284416,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 3651039467,
+  "lat": 47.5972996,
+  "lon": -122.3262469,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance",
+    "fee": "no",
+    "maxheight": "6'0\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3653379053,
+  "lat": 47.6110090,
+  "lon": -122.3414661,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "12'0\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3659529777,
+  "lat": 47.6178524,
+  "lon": -122.3380008,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "13'4\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3674255703,
+  "lat": 47.6098475,
+  "lon": -122.3434299,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3708561809,
+  "lat": 47.6154063,
+  "lon": -122.3337829,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "7'2\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3714590750,
+  "lat": 47.6206233,
+  "lon": -122.3364860,
+  "tags": {
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "maxheight": "below_default",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3714590752,
+  "lat": 47.6207360,
+  "lon": -122.3364302,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "1051",
+    "addr:postcode": "98109",
+    "addr:state": "WA",
+    "addr:street": "Thomas Street",
+    "amenity": "parking_entrance",
+    "entrance": "exit",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3874094360,
+  "lat": 47.6099097,
+  "lon": -122.3416438,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3874121459,
+  "lat": 47.6089964,
+  "lon": -122.3240935,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3874121461,
+  "lat": 47.6086643,
+  "lon": -122.3240413,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3883966737,
+  "lat": 47.6070673,
+  "lon": -122.3286298,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'8\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3883966746,
+  "lat": 47.6067142,
+  "lon": -122.3281808,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3883966751,
+  "lat": 47.6065349,
+  "lon": -122.3276345,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3885566435,
+  "lat": 47.6147003,
+  "lon": -122.3385544,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "2001",
+    "addr:postcode": "98121",
+    "addr:state": "WA",
+    "addr:street": "Westlake Avenue",
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3885566440,
+  "lat": 47.6154958,
+  "lon": -122.3389977,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'8\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3996640134,
+  "lat": 47.6066988,
+  "lon": -122.3359140,
+  "tags": {
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3996640135,
+  "lat": 47.6067288,
+  "lon": -122.3310505,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3996640536,
+  "lat": 47.6069861,
+  "lon": -122.3357694,
+  "tags": {
+    "addr:state": "WA",
+    "amenity": "parking",
+    "layer": "-1",
+    "name": "1201 Third Avenue Parking",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3996676345,
+  "lat": 47.6079853,
+  "lon": -122.3317331,
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3998384126,
+  "lat": 47.6029226,
+  "lon": -122.3342251,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3998384144,
+  "lat": 47.6032475,
+  "lon": -122.3345205,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3998474138,
+  "lat": 47.6072547,
+  "lon": -122.3319378,
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3998515979,
+  "lat": 47.6086721,
+  "lon": -122.3330212,
+  "tags": {
+    "access": "yes",
+    "addr:state": "WA",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "name": "IBM Building Parking",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 3998516031,
+  "lat": 47.6090642,
+  "lon": -122.3331560,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3998516037,
+  "lat": 47.6093880,
+  "lon": -122.3330230,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 3998527962,
+  "lat": 47.6089362,
+  "lon": -122.3361536,
+  "tags": {
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4015490451,
+  "lat": 47.6158319,
+  "lon": -122.3404922,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "layer": "-1",
+    "parking": "underground",
+    "surface": "concrete",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4016839918,
+  "lat": 47.6162164,
+  "lon": -122.3404126,
+  "tags": {
+    "access": "delivery",
+    "amenity": "parking",
+    "capacity": "0",
+    "parking": "surface",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "node",
+  "id": 4035752065,
+  "lat": 47.6107625,
+  "lon": -122.3231178,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'6\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4059021850,
+  "lat": 47.6109167,
+  "lon": -122.3450003,
+  "tags": {
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "maxheight": "6'7\"",
+    "name": "Market Place Parking Garage",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4137555560,
+  "lat": 47.6076537,
+  "lon": -122.3413024,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 4147984693,
+  "lat": 47.6043106,
+  "lon": -122.3321915,
+  "tags": {
+    "amenity": "parking_entrance",
+    "name": "Pacific Building Parking",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4212679625,
+  "lat": 47.6103665,
+  "lon": -122.3428490,
+  "tags": {
+    "amenity": "parking",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 4243882894,
+  "lat": 47.6143318,
+  "lon": -122.3282643,
+  "tags": {
+    "amenity": "parking_entrance",
+    "name": "Pike & Minor Garage",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 4313919819,
+  "lat": 47.6165837,
+  "lon": -122.3417258,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'8\"",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 4326500636,
+  "lat": 47.6128249,
+  "lon": -122.3361738,
+  "tags": {
+    "amenity": "parking_entrance",
+    "operator": "Medical Dental Building",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4379826024,
+  "lat": 47.6094767,
+  "lon": -122.3240112,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 4469611860,
+  "lat": 47.6100352,
+  "lon": -122.3373855,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "334",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Pike Street",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "name": "Century Square Garage",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4535147468,
+  "lat": 47.6114400,
+  "lon": -122.3340939,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'8\"",
+    "name": "Meridian Parking",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 4622824256,
+  "lat": 47.6088062,
+  "lon": -122.3321234,
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4633818919,
+  "lat": 47.6141969,
+  "lon": -122.3373216,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4633818920,
+  "lat": 47.6145465,
+  "lon": -122.3367906,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'10\"",
+    "name": "Metropolitan Towers Apartments Parking Garage",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4639109934,
+  "lat": 47.6081389,
+  "lon": -122.3376446,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "200",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "University Street",
+    "amenity": "parking_entrance",
+    "capacity": "430",
+    "covered": "yes",
+    "fee": "yes",
+    "lit": "yes",
+    "maxheight": "6’8”",
+    "name": "Benaroya Hall Garage",
+    "operator": "Benaroya Hall",
+    "parking": "underground",
+    "phone": "+1-206-215-4700",
+    "supervised": "yes",
+    "surface": "concrete",
+    "website": "https://benaroyahall.org/benaroyahall/plan-visit/parking"
+  }
+},
+{
+  "type": "node",
+  "id": 4760566171,
+  "lat": 47.6021994,
+  "lon": -122.3330268,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 4804326294,
+  "lat": 47.6166316,
+  "lon": -122.3296917,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4829362485,
+  "lat": 47.6033690,
+  "lon": -122.3342993,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 4838962276,
+  "lat": 47.6147948,
+  "lon": -122.3277992,
+  "tags": {
+    "amenity": "parking_entrance",
+    "covered": "yes",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4845036441,
+  "lat": 47.6227331,
+  "lon": -122.3430157,
+  "tags": {
+    "access": "private",
+    "amenity": "parking_entrance",
+    "maxheight": "8'2\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4848403559,
+  "lat": 47.6162086,
+  "lon": -122.3463989,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 4886994461,
+  "lat": 47.6088695,
+  "lon": -122.3363116,
+  "tags": {
+    "addr:state": "WA",
+    "amenity": "parking_entrance",
+    "maxheight": "6'2\"",
+    "name": "Cobb Garage",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 4886994462,
+  "lat": 47.6082301,
+  "lon": -122.3362016,
+  "tags": {
+    "amenity": "parking_entrance",
+    "fee": "no",
+    "maxheight": "10'0\"",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 4886994463,
+  "lat": 47.6080401,
+  "lon": -122.3355840,
+  "tags": {
+    "amenity": "parking_entrance",
+    "name": "Cobb Garage",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 4906464362,
+  "lat": 47.6128693,
+  "lon": -122.3358936,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "600",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Pine Street",
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "lit": "yes",
+    "name": "Pacific Place",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 12:00-19:00",
+    "operator": "Pacific Place",
+    "parking": "underground",
+    "phone": "+1-206-652-1300",
+    "supervised": "no",
+    "surface": "concrete",
+    "website": "https://pacificplaceseattle.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4906464363,
+  "lat": 47.6131824,
+  "lon": -122.3349563,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "600",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Pine Street",
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "lit": "yes",
+    "name": "Pacific Place",
+    "opening_hours": "Mo-Sa 11:00-19:00; Su 12:00-19:00",
+    "operator": "Pacific Place",
+    "parking": "underground",
+    "phone": "+1-206-652-1300",
+    "supervised": "no",
+    "surface": "concrete",
+    "website": "https://pacificplaceseattle.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4917798993,
+  "lat": 47.6112897,
+  "lon": -122.3398583,
+  "tags": {
+    "amenity": "parking_entrance",
+    "covered": "yes",
+    "maxheight": "6'10\"",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 5035947287,
+  "lat": 47.6224163,
+  "lon": -122.3351595,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 5255002745,
+  "lat": 47.6106812,
+  "lon": -122.3292524,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "900",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "University Street",
+    "amenity": "parking_entrance",
+    "maxheight": "6'7\"",
+    "name": "Horizon House Garage",
+    "opening_hours": "24/7",
+    "parking": "underground",
+    "phone": "+1-206-624-3700",
+    "website": "http://www.horizonhouse.org/"
+  }
+},
+{
+  "type": "node",
+  "id": 5257132764,
+  "lat": 47.6084991,
+  "lon": -122.3276120,
+  "tags": {
+    "access": "private",
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 5371638100,
+  "lat": 47.6219040,
+  "lon": -122.3351439,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 5371638102,
+  "lat": 47.6219072,
+  "lon": -122.3364917,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance",
+    "level": "0",
+    "maxheight": "13'0\"",
+    "name": "Ruby/Dawson",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 5606240734,
+  "lat": 47.6107054,
+  "lon": -122.3253251,
+  "tags": {
+    "access": "private",
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 5665509916,
+  "lat": 47.6181600,
+  "lon": -122.3457561,
+  "tags": {
+    "access": "permissive",
+    "amenity": "parking_entrance",
+    "covered": "yes",
+    "fee": "yes",
+    "maxheight": "2.13",
+    "operator": "Skye at Belltown",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 6185165158,
+  "lat": 47.6066800,
+  "lon": -122.3264784,
+  "tags": {
+    "access": "private",
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 6185237394,
+  "lat": 47.6086039,
+  "lon": -122.3277104,
+  "tags": {
+    "access": "private",
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 6185278396,
+  "lat": 47.6075806,
+  "lon": -122.3274601,
+  "tags": {
+    "access": "private",
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 6185278417,
+  "lat": 47.6078360,
+  "lon": -122.3276907,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 6185312979,
+  "lat": 47.6075586,
+  "lon": -122.3279630,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 6341890901,
+  "lat": 47.6144977,
+  "lon": -122.3256493,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "lit": "yes",
+    "maxheight": "8'6\"",
+    "name": "The Summit Garage",
+    "parking": "multi-storey",
+    "supervised": "no",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "node",
+  "id": 7090155912,
+  "lat": 47.6115775,
+  "lon": -122.3317325,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:state": "WA",
+    "addr:street": "8th Avenue",
+    "amenity": "parking_entrance",
+    "description": "Washington State Convention Center \n8th Ave Main Garage Entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 7604516011,
+  "lat": 47.6096435,
+  "lon": -122.3390266,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 8307593837,
+  "lat": 47.6165623,
+  "lon": -122.3407819,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "lit": "yes",
+    "operator": "Amazon.com",
+    "parking": "underground",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "node",
+  "id": 8307697591,
+  "lat": 47.6180605,
+  "lon": -122.3355360,
+  "tags": {
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 8430534994,
+  "lat": 47.6081633,
+  "lon": -122.3235538,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 8549730068,
+  "lat": 47.6052571,
+  "lon": -122.3292368,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 8625018871,
+  "lat": 47.6054256,
+  "lon": -122.3300405,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 8625018872,
+  "lat": 47.6053273,
+  "lon": -122.3297669,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 8941417907,
+  "lat": 47.6105054,
+  "lon": -122.3340459,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 9038330562,
+  "lat": 47.6018253,
+  "lon": -122.3329798,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 9352291986,
+  "lat": 47.6160170,
+  "lon": -122.3405977,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 9452590671,
+  "lat": 47.6128509,
+  "lon": -122.3333616,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 9452590672,
+  "lat": 47.6127693,
+  "lon": -122.3335565,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 9504184723,
+  "lat": 47.6135184,
+  "lon": -122.3345257,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 9531528099,
+  "lat": 47.6060408,
+  "lon": -122.3274335,
+  "tags": {
+    "access": "private",
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 9898965542,
+  "lat": 47.6120502,
+  "lon": -122.3336158,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10073338933,
+  "lat": 47.5973801,
+  "lon": -122.3349520,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10142136692,
+  "lat": 47.6163024,
+  "lon": -122.3327005,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10271268946,
+  "lat": 47.6121511,
+  "lon": -122.3402044,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'8\"",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 10292670090,
+  "lat": 47.6191765,
+  "lon": -122.3356680,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10308149086,
+  "lat": 47.6057031,
+  "lon": -122.3364355,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "6'2\"",
+    "name": "Second & Seneca Parking",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 10593082262,
+  "lat": 47.6086490,
+  "lon": -122.3302874,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 10653134991,
+  "lat": 47.6207617,
+  "lon": -122.3469251,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 10711199591,
+  "lat": 47.6125708,
+  "lon": -122.3307069,
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 10711199595,
+  "lat": 47.6127634,
+  "lon": -122.3302787,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 10740258901,
+  "lat": 47.5961692,
+  "lon": -122.3339219,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10744058207,
+  "lat": 47.5984579,
+  "lon": -122.3309604,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10857333596,
+  "lat": 47.6089201,
+  "lon": -122.3433650,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 10870220632,
+  "lat": 47.6198180,
+  "lon": -122.3441848,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10870220635,
+  "lat": 47.6208087,
+  "lon": -122.3441868,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 10956899282,
+  "lat": 47.6204367,
+  "lon": -122.3302901,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 11014532849,
+  "lat": 47.6055361,
+  "lon": -122.3233808,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 11014532850,
+  "lat": 47.6055884,
+  "lon": -122.3234293,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 11014532851,
+  "lat": 47.6056825,
+  "lon": -122.3235165,
+  "tags": {
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "parking": "underground",
+    "ref": "P2"
+  }
+},
+{
+  "type": "node",
+  "id": 11077953584,
+  "lat": 47.6149756,
+  "lon": -122.3304606,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 11077953585,
+  "lat": 47.6150537,
+  "lon": -122.3314602,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 11228518327,
+  "lat": 47.6065738,
+  "lon": -122.3382124,
+  "tags": {
+    "amenity": "parking_entrance",
+    "bicycle": "dismount",
+    "foot": "permissive",
+    "vehicle": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11228518333,
+  "lat": 47.6062703,
+  "lon": -122.3390490,
+  "tags": {
+    "amenity": "parking_entrance",
+    "bicycle": "dismount",
+    "foot": "permissive",
+    "vehicle": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11230125097,
+  "lat": 47.6183341,
+  "lon": -122.3446926,
+  "tags": {
+    "amenity": "parking_entrance",
+    "level": "0",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 11408492871,
+  "lat": 47.6079932,
+  "lon": -122.3384979,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "1301",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "2nd Avenue",
+    "amenity": "parking_entrance",
+    "maxheight": "6’8”",
+    "name": "JPMorganChase Center Parking Garage",
+    "opening_hours": "Mo-Fr 06:00-22:00; Sa 09:00-00:00; Su 10:00-22:00",
+    "website": "https://abmparking.com/facilities/jpmorganchase-center-garage/"
+  }
+},
+{
+  "type": "node",
+  "id": 11408727869,
+  "lat": 47.6059951,
+  "lon": -122.3352461,
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "node",
+  "id": 11688147018,
+  "lat": 47.6085040,
+  "lon": -122.3422866,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 11721909388,
+  "lat": 47.6123315,
+  "lon": -122.3378330,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "12'0\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 11721909389,
+  "lat": 47.6123527,
+  "lon": -122.3377829,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight": "12'0\"",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 12139552966,
+  "lat": 47.6166834,
+  "lon": -122.3396913,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12145852188,
+  "lat": 47.6163057,
+  "lon": -122.3310722,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12145852191,
+  "lat": 47.6159627,
+  "lon": -122.3310386,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "node",
+  "id": 12373035939,
+  "lat": 47.6192327,
+  "lon": -122.3448206,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance",
+    "level": "-1",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 12682529736,
+  "lat": 47.6221424,
+  "lon": -122.3365166,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance",
+    "level": "0",
+    "name": "Invictus",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 12763511601,
+  "lat": 47.6164496,
+  "lon": -122.3303138,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "1731",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Minor Avenue",
+    "amenity": "parking",
+    "name": "Metpark West",
+    "opening_hours": "24/7",
+    "parking": "underground",
+    "phone": "+1-206-381-1789",
+    "website": "https://beaconcapital.com/property/met-park"
+  }
+},
+{
+  "type": "node",
+  "id": 12919687519,
+  "lat": 47.6197529,
+  "lon": -122.3309592,
+  "tags": {
+    "access": "customers",
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "level": "0"
+  }
+},
+{
+  "type": "node",
+  "id": 13102501101,
+  "lat": 47.6057696,
+  "lon": -122.3368976,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "First & Spring Garage",
+    "opening_hours": "Su-Fr 10:00-18:00",
+    "operator": "ABM",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13123911287,
+  "lat": 47.6182848,
+  "lon": -122.3432049,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13124080840,
+  "lat": 47.6192073,
+  "lon": -122.3378042,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking_entrance",
+    "fee": "yes",
+    "operator": "Kiara",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696611,
+  "lat": 47.6047778,
+  "lon": -122.3292483,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696614,
+  "lat": 47.6046340,
+  "lon": -122.3290530,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696616,
+  "lat": 47.6046593,
+  "lon": -122.3286883,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696620,
+  "lat": 47.6042757,
+  "lon": -122.3283669,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696623,
+  "lat": 47.6040926,
+  "lon": -122.3285541,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696626,
+  "lat": 47.6036821,
+  "lon": -122.3295057,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696629,
+  "lat": 47.6027982,
+  "lon": -122.3269905,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696631,
+  "lat": 47.6030188,
+  "lon": -122.3277587,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696634,
+  "lat": 47.6021765,
+  "lon": -122.3285200,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696636,
+  "lat": 47.6023654,
+  "lon": -122.3274410,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696638,
+  "lat": 47.6041537,
+  "lon": -122.3307178,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696641,
+  "lat": 47.6047778,
+  "lon": -122.3310816,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696645,
+  "lat": 47.6049793,
+  "lon": -122.3311511,
+  "tags": {
+    "amenity": "parking_entrance",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13606696647,
+  "lat": 47.6055393,
+  "lon": -122.3315494,
+  "tags": {
+    "amenity": "parking_entrance",
+    "maxheight:signed": "no",
+    "parking": "underground"
+  }
+},
+{
+  "type": "node",
+  "id": 13660706001,
+  "lat": 47.6175927,
+  "lon": -122.3368557,
+  "tags": {
+    "amenity": "parking_entrance"
+  }
+},
+{
+  "type": "way",
+  "id": 25788432,
+  "bounds": {
+    "minlat": 47.6176711,
+    "minlon": -122.3377205,
+    "maxlat": 47.6181372,
+    "maxlon": -122.3367769
+  },
+  "geometry": [
+    { "lat": 47.6180142, "lon": -122.3377181 },
+    { "lat": 47.6180390, "lon": -122.3377205 },
+    { "lat": 47.6180588, "lon": -122.3377158 },
+    { "lat": 47.6180799, "lon": -122.3377059 },
+    { "lat": 47.6181018, "lon": -122.3376896 },
+    { "lat": 47.6181372, "lon": -122.3376588 },
+    { "lat": 47.6180998, "lon": -122.3375734 },
+    { "lat": 47.6180813, "lon": -122.3375109 },
+    { "lat": 47.6180715, "lon": -122.3374406 },
+    { "lat": 47.6180859, "lon": -122.3373075 },
+    { "lat": 47.6180453, "lon": -122.3371008 },
+    { "lat": 47.6181290, "lon": -122.3369744 },
+    { "lat": 47.6180915, "lon": -122.3369091 },
+    { "lat": 47.6180793, "lon": -122.3368895 },
+    { "lat": 47.6180042, "lon": -122.3367769 },
+    { "lat": 47.6176711, "lon": -122.3372130 },
+    { "lat": 47.6178416, "lon": -122.3375044 },
+    { "lat": 47.6178472, "lon": -122.3375030 },
+    { "lat": 47.6178977, "lon": -122.3375899 },
+    { "lat": 47.6178943, "lon": -122.3375947 },
+    { "lat": 47.6179417, "lon": -122.3376749 },
+    { "lat": 47.6179478, "lon": -122.3376678 },
+    { "lat": 47.6179702, "lon": -122.3377031 },
+    { "lat": 47.6179929, "lon": -122.3377126 },
+    { "lat": 47.6180142, "lon": -122.3377181 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27182884,
+  "bounds": {
+    "minlat": 47.5978685,
+    "minlon": -122.3272413,
+    "maxlat": 47.5982748,
+    "maxlon": -122.3264975
+  },
+  "geometry": [
+    { "lat": 47.5982744, "lon": -122.3272413 },
+    { "lat": 47.5982745, "lon": -122.3270615 },
+    { "lat": 47.5982745, "lon": -122.3269985 },
+    { "lat": 47.5982748, "lon": -122.3264980 },
+    { "lat": 47.5978687, "lon": -122.3264975 },
+    { "lat": 47.5978685, "lon": -122.3270112 },
+    { "lat": 47.5979386, "lon": -122.3270113 },
+    { "lat": 47.5979385, "lon": -122.3272409 },
+    { "lat": 47.5982744, "lon": -122.3272413 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "76",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "operator": "IPM",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27183082,
+  "bounds": {
+    "minlat": 47.6004381,
+    "minlon": -122.3262107,
+    "maxlat": 47.6006011,
+    "maxlon": -122.3257719
+  },
+  "geometry": [
+    { "lat": 47.6006011, "lon": -122.3262097 },
+    { "lat": 47.6005997, "lon": -122.3257719 },
+    { "lat": 47.6004381, "lon": -122.3257729 },
+    { "lat": 47.6004394, "lon": -122.3262107 },
+    { "lat": 47.6006011, "lon": -122.3262097 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27183086,
+  "bounds": {
+    "minlat": 47.6006208,
+    "minlon": -122.3270060,
+    "maxlat": 47.6007871,
+    "maxlon": -122.3266929
+  },
+  "geometry": [
+    { "lat": 47.6007857, "lon": -122.3270060 },
+    { "lat": 47.6007871, "lon": -122.3266962 },
+    { "lat": 47.6006242, "lon": -122.3266929 },
+    { "lat": 47.6006208, "lon": -122.3269969 },
+    { "lat": 47.6007857, "lon": -122.3270060 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "551",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "South Washington Street",
+    "amenity": "parking",
+    "capacity": "20",
+    "description": "U-Park System #021\nStalls 51-68",
+    "fee": "yes",
+    "name": "U-Park System #021 (Stalls 51-68)",
+    "operator": "U-Park System",
+    "operator:type": "private",
+    "parking": "surface",
+    "payment:app": "yes",
+    "surface": "paved",
+    "website": "https://www.upark.us"
+  }
+},
+{
+  "type": "way",
+  "id": 27183089,
+  "bounds": {
+    "minlat": 47.6004145,
+    "minlon": -122.3269491,
+    "maxlat": 47.6005866,
+    "maxlon": -122.3265016
+  },
+  "geometry": [
+    { "lat": 47.6005866, "lon": -122.3269479 },
+    { "lat": 47.6005852, "lon": -122.3265016 },
+    { "lat": 47.6004145, "lon": -122.3265028 },
+    { "lat": 47.6004159, "lon": -122.3269491 },
+    { "lat": 47.6005866, "lon": -122.3269479 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "brand": "Diamond Parking",
+    "brand:wikidata": "Q5270887",
+    "fee": "yes",
+    "name": "Diamond Parking",
+    "operator": "Diamond Parking",
+    "operator:type": "private",
+    "operator:wikidata": "Q5270887",
+    "operator:wikipedia": "en:Diamond Parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27183093,
+  "bounds": {
+    "minlat": 47.6002930,
+    "minlon": -122.3268714,
+    "maxlat": 47.6003695,
+    "maxlon": -122.3264762
+  },
+  "geometry": [
+    { "lat": 47.6003695, "lon": -122.3268709 },
+    { "lat": 47.6003683, "lon": -122.3264762 },
+    { "lat": 47.6002930, "lon": -122.3264767 },
+    { "lat": 47.6002942, "lon": -122.3268714 },
+    { "lat": 47.6003695, "lon": -122.3268709 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27183145,
+  "bounds": {
+    "minlat": 47.6001295,
+    "minlon": -122.3275360,
+    "maxlat": 47.6004468,
+    "maxlon": -122.3270640
+  },
+  "geometry": [
+    { "lat": 47.6004468, "lon": -122.3272964 },
+    { "lat": 47.6004462, "lon": -122.3270650 },
+    { "lat": 47.6001295, "lon": -122.3270640 },
+    { "lat": 47.6001423, "lon": -122.3275360 },
+    { "lat": 47.6003598, "lon": -122.3275327 },
+    { "lat": 47.6003604, "lon": -122.3272946 },
+    { "lat": 47.6004468, "lon": -122.3272964 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "capacity": "50",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27183156,
+  "bounds": {
+    "minlat": 47.6004561,
+    "minlon": -122.3283091,
+    "maxlat": 47.6007965,
+    "maxlon": -122.3278000
+  },
+  "geometry": [
+    { "lat": 47.6007936, "lon": -122.3283091 },
+    { "lat": 47.6007965, "lon": -122.3278350 },
+    { "lat": 47.6007840, "lon": -122.3278000 },
+    { "lat": 47.6004564, "lon": -122.3278014 },
+    { "lat": 47.6004561, "lon": -122.3283079 },
+    { "lat": 47.6007936, "lon": -122.3283091 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "425",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "South Washington Street",
+    "amenity": "parking",
+    "capacity": "75",
+    "fee": "yes",
+    "name": "U-Park System #053",
+    "opening_hours": "24/7",
+    "operator": "U-Park System",
+    "operator:type": "private",
+    "parking": "surface",
+    "payment:app": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "surface": "paved",
+    "website": "https://www.upark.us"
+  }
+},
+{
+  "type": "way",
+  "id": 27183174,
+  "bounds": {
+    "minlat": 47.6004666,
+    "minlon": -122.3288293,
+    "maxlat": 47.6007863,
+    "maxlon": -122.3283507
+  },
+  "geometry": [
+    { "lat": 47.6007849, "lon": -122.3288293 },
+    { "lat": 47.6007863, "lon": -122.3283529 },
+    { "lat": 47.6004680, "lon": -122.3283507 },
+    { "lat": 47.6004666, "lon": -122.3288271 },
+    { "lat": 47.6007849, "lon": -122.3288293 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "54",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "operator": "Diamond",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27183177,
+  "bounds": {
+    "minlat": 47.5993329,
+    "minlon": -122.3275294,
+    "maxlat": 47.5999353,
+    "maxlon": -122.3270632
+  },
+  "geometry": [
+    { "lat": 47.5999343, "lon": -122.3275294 },
+    { "lat": 47.5999353, "lon": -122.3270658 },
+    { "lat": 47.5993338, "lon": -122.3270632 },
+    { "lat": 47.5993329, "lon": -122.3275267 },
+    { "lat": 47.5996398, "lon": -122.3275280 },
+    { "lat": 47.5999343, "lon": -122.3275294 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "100",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "parking": "surface",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 27183207,
+  "bounds": {
+    "minlat": 47.6009660,
+    "minlon": -122.3275298,
+    "maxlat": 47.6011262,
+    "maxlon": -122.3264638
+  },
+  "geometry": [
+    { "lat": 47.6011257, "lon": -122.3275288 },
+    { "lat": 47.6009724, "lon": -122.3275298 },
+    { "lat": 47.6009660, "lon": -122.3265000 },
+    { "lat": 47.6010052, "lon": -122.3264638 },
+    { "lat": 47.6010976, "lon": -122.3264668 },
+    { "lat": 47.6011262, "lon": -122.3264967 },
+    { "lat": 47.6011257, "lon": -122.3275288 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "120",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "5th Avenue South",
+    "amenity": "parking",
+    "capacity": "60",
+    "fee": "yes",
+    "name": "U-Park System #088",
+    "operator": "U-Park System",
+    "operator:type": "private",
+    "parking": "surface",
+    "payment:app": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 27183348,
+  "bounds": {
+    "minlat": 47.5987530,
+    "minlon": -122.3262261,
+    "maxlat": 47.5990612,
+    "maxlon": -122.3257581
+  },
+  "geometry": [
+    { "lat": 47.5990612, "lon": -122.3259047 },
+    { "lat": 47.5988836, "lon": -122.3259066 },
+    { "lat": 47.5988851, "lon": -122.3262248 },
+    { "lat": 47.5987552, "lon": -122.3262261 },
+    { "lat": 47.5987530, "lon": -122.3257613 },
+    { "lat": 47.5990606, "lon": -122.3257581 },
+    { "lat": 47.5990612, "lon": -122.3259047 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 27183355,
+  "bounds": {
+    "minlat": 47.5996354,
+    "minlon": -122.3313841,
+    "maxlat": 47.5999592,
+    "maxlon": -122.3309716
+  },
+  "geometry": [
+    { "lat": 47.5999592, "lon": -122.3313794 },
+    { "lat": 47.5999566, "lon": -122.3309716 },
+    { "lat": 47.5996354, "lon": -122.3309762 },
+    { "lat": 47.5996380, "lon": -122.3313841 },
+    { "lat": 47.5996915, "lon": -122.3313833 },
+    { "lat": 47.5998714, "lon": -122.3313807 },
+    { "lat": 47.5999592, "lon": -122.3313794 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 27183368,
+  "bounds": {
+    "minlat": 47.6009834,
+    "minlon": -122.3327069,
+    "maxlat": 47.6012933,
+    "maxlon": -122.3322535
+  },
+  "geometry": [
+    { "lat": 47.6012933, "lon": -122.3327059 },
+    { "lat": 47.6012926, "lon": -122.3322535 },
+    { "lat": 47.6009834, "lon": -122.3322545 },
+    { "lat": 47.6009841, "lon": -122.3327069 },
+    { "lat": 47.6012933, "lon": -122.3327059 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 52781697,
+  "bounds": {
+    "minlat": 47.6018187,
+    "minlon": -122.3333998,
+    "maxlat": 47.6021623,
+    "maxlon": -122.3323108
+  },
+  "geometry": [
+    { "lat": 47.6021623, "lon": -122.3326166 },
+    { "lat": 47.6018512, "lon": -122.3333891 },
+    { "lat": 47.6018295, "lon": -122.3333998 },
+    { "lat": 47.6018253, "lon": -122.3329798 },
+    { "lat": 47.6018187, "lon": -122.3323108 },
+    { "lat": 47.6018937, "lon": -122.3323776 },
+    { "lat": 47.6021045, "lon": -122.3325651 },
+    { "lat": 47.6021623, "lon": -122.3326166 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "515",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "2nd Avenue",
+    "alt_name": "Sunken Ship",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "3",
+    "fee": "yes",
+    "image": "http://4.bp.blogspot.com/_FsXNyBINNBg/SoDxWbfoo7I/AAAAAAAADds/tNcxlmlgTBo/s1600-h/IMG_0111.JPG",
+    "name": "Sinking Ship Garage",
+    "parking": "multi-storey",
+    "source": "King County GIS;data.seattle.gov",
+    "start_date": "1961",
+    "wikidata": "Q19979272",
+    "wikipedia": "en:Sinking Ship"
+  }
+},
+{
+  "type": "way",
+  "id": 110175999,
+  "bounds": {
+    "minlat": 47.6038073,
+    "minlon": -122.3318202,
+    "maxlat": 47.6042408,
+    "maxlon": -122.3311781
+  },
+  "geometry": [
+    { "lat": 47.6040758, "lon": -122.3318202 },
+    { "lat": 47.6042408, "lon": -122.3314241 },
+    { "lat": 47.6041867, "lon": -122.3313746 },
+    { "lat": 47.6040477, "lon": -122.3312471 },
+    { "lat": 47.6039723, "lon": -122.3311781 },
+    { "lat": 47.6038073, "lon": -122.3315742 },
+    { "lat": 47.6040758, "lon": -122.3318202 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "701",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "4th Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "1",
+    "parking": "multi-storey",
+    "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0942000615",
+    "source:addr:id": "834100",
+    "start_date": "1964"
+  }
+},
+{
+  "type": "way",
+  "id": 140345962,
+  "bounds": {
+    "minlat": 47.6021624,
+    "minlon": -122.3333590,
+    "maxlat": 47.6025843,
+    "maxlon": -122.3327456
+  },
+  "geometry": [
+    { "lat": 47.6025843, "lon": -122.3329899 },
+    { "lat": 47.6023171, "lon": -122.3327456 },
+    { "lat": 47.6021994, "lon": -122.3330268 },
+    { "lat": 47.6021624, "lon": -122.3331151 },
+    { "lat": 47.6022608, "lon": -122.3332051 },
+    { "lat": 47.6024299, "lon": -122.3333590 },
+    { "lat": 47.6025843, "lon": -122.3329899 }
+  ],
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housename": "Butler Block",
+    "addr:housenumber": "114",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "James Street",
+    "alt_name": "Butler Garage",
+    "amenity": "parking",
+    "building": "office",
+    "building:levels": "9",
+    "image": "http://en.wikipedia.org/wiki/File:Seattle_-_Butler_Block_01.jpg",
+    "name": "Butler Block",
+    "old_name": "Butler Hotel",
+    "old_name:end_date": "1934",
+    "opening_hours": "24/7",
+    "parking": "multi-storey",
+    "source": "data.seattle.gov;https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=-306858901",
+    "start_date": "1890",
+    "website": "https://diamond.permitpoint.com/Location/Detail/7fb62bd6-1c9a-4589-aa87-8cfa79b4ff8f",
+    "wikidata": "Q5002620",
+    "wikipedia": "en:Butler Hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 140628831,
+  "bounds": {
+    "minlat": 47.6024158,
+    "minlon": -122.3353556,
+    "maxlat": 47.6031091,
+    "maxlon": -122.3345104
+  },
+  "geometry": [
+    { "lat": 47.6031091, "lon": -122.3350596 },
+    { "lat": 47.6031016, "lon": -122.3350522 },
+    { "lat": 47.6031082, "lon": -122.3350367 },
+    { "lat": 47.6031005, "lon": -122.3349939 },
+    { "lat": 47.6030911, "lon": -122.3349851 },
+    { "lat": 47.6030947, "lon": -122.3349760 },
+    { "lat": 47.6030217, "lon": -122.3349080 },
+    { "lat": 47.6030160, "lon": -122.3349180 },
+    { "lat": 47.6030065, "lon": -122.3349086 },
+    { "lat": 47.6029799, "lon": -122.3349180 },
+    { "lat": 47.6029661, "lon": -122.3349044 },
+    { "lat": 47.6029589, "lon": -122.3348647 },
+    { "lat": 47.6029500, "lon": -122.3348558 },
+    { "lat": 47.6029537, "lon": -122.3348463 },
+    { "lat": 47.6026015, "lon": -122.3345239 },
+    { "lat": 47.6025971, "lon": -122.3345339 },
+    { "lat": 47.6025706, "lon": -122.3345104 },
+    { "lat": 47.6025513, "lon": -122.3345159 },
+    { "lat": 47.6024158, "lon": -122.3348419 },
+    { "lat": 47.6024193, "lon": -122.3348694 },
+    { "lat": 47.6024459, "lon": -122.3348919 },
+    { "lat": 47.6024425, "lon": -122.3349060 },
+    { "lat": 47.6029354, "lon": -122.3353556 },
+    { "lat": 47.6029398, "lon": -122.3353456 },
+    { "lat": 47.6029505, "lon": -122.3353545 },
+    { "lat": 47.6029794, "lon": -122.3353437 },
+    { "lat": 47.6029861, "lon": -122.3353287 },
+    { "lat": 47.6029935, "lon": -122.3353339 },
+    { "lat": 47.6030203, "lon": -122.3352673 },
+    { "lat": 47.6030085, "lon": -122.3352578 },
+    { "lat": 47.6030288, "lon": -122.3352493 },
+    { "lat": 47.6030730, "lon": -122.3351452 },
+    { "lat": 47.6030682, "lon": -122.3351182 },
+    { "lat": 47.6030804, "lon": -122.3351282 },
+    { "lat": 47.6031091, "lon": -122.3350596 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "721",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "1st Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "9",
+    "building:material": "concrete",
+    "fee": "yes",
+    "name": "1st and Columbia Parking Garage",
+    "opening_hours": "Mo-Fr 06:00-24:00; Sa,Su 08:00-24:00",
+    "parking": "multi-storey",
+    "phone": "+1-206-713-4810",
+    "source": "data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=8591400025",
+    "start_date": "1970"
+  }
+},
+{
+  "type": "way",
+  "id": 140676001,
+  "bounds": {
+    "minlat": 47.6089986,
+    "minlon": -122.3290954,
+    "maxlat": 47.6096597,
+    "maxlon": -122.3282529
+  },
+  "geometry": [
+    { "lat": 47.6091574, "lon": -122.3282529 },
+    { "lat": 47.6096597, "lon": -122.3287181 },
+    { "lat": 47.6095009, "lon": -122.3290954 },
+    { "lat": 47.6089986, "lon": -122.3286303 },
+    { "lat": 47.6091574, "lon": -122.3282529 }
+  ],
+  "tags": {
+    "access": "customers",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1101",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "9th Avenue",
+    "amenity": "parking",
+    "building": "parking",
+    "building:levels": "4",
+    "fee": "yes",
+    "lit": "yes",
+    "name": "9th Avenue Garage",
+    "parking": "multi-storey",
+    "source": "King County GIS;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=1979200170",
+    "start_date": "1966"
+  }
+},
+{
+  "type": "way",
+  "id": 140676013,
+  "bounds": {
+    "minlat": 47.6085348,
+    "minlon": -122.3275980,
+    "maxlat": 47.6089877,
+    "maxlon": -122.3269181
+  },
+  "geometry": [
+    { "lat": 47.6085348, "lon": -122.3273378 },
+    { "lat": 47.6088129, "lon": -122.3275980 },
+    { "lat": 47.6089877, "lon": -122.3271791 },
+    { "lat": 47.6087081, "lon": -122.3269181 },
+    { "lat": 47.6085348, "lon": -122.3273378 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "building": "yes",
+    "parking": "multi-storey",
+    "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=1979200265",
+    "start_date": "1926"
+  }
+},
+{
+  "type": "way",
+  "id": 160311198,
+  "bounds": {
+    "minlat": 47.6158015,
+    "minlon": -122.3428755,
+    "maxlat": 47.6162979,
+    "maxlon": -122.3421226
+  },
+  "geometry": [
+    { "lat": 47.6159830, "lon": -122.3421753 },
+    { "lat": 47.6158015, "lon": -122.3424115 },
+    { "lat": 47.6160759, "lon": -122.3428755 },
+    { "lat": 47.6162979, "lon": -122.3425866 },
+    { "lat": 47.6160235, "lon": -122.3421226 },
+    { "lat": 47.6159830, "lon": -122.3421753 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 160311212,
+  "bounds": {
+    "minlat": 47.6161102,
+    "minlon": -122.3425435,
+    "maxlat": 47.6165564,
+    "maxlon": -122.3418767
+  },
+  "geometry": [
+    { "lat": 47.6165564, "lon": -122.3422502 },
+    { "lat": 47.6163356, "lon": -122.3418767 },
+    { "lat": 47.6161102, "lon": -122.3421700 },
+    { "lat": 47.6163310, "lon": -122.3425435 },
+    { "lat": 47.6165564, "lon": -122.3422502 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 169510048,
+  "bounds": {
+    "minlat": 47.6109292,
+    "minlon": -122.3266124,
+    "maxlat": 47.6113759,
+    "maxlon": -122.3259469
+  },
+  "geometry": [
+    { "lat": 47.6111959, "lon": -122.3266124 },
+    { "lat": 47.6109292, "lon": -122.3263656 },
+    { "lat": 47.6109710, "lon": -122.3262701 },
+    { "lat": 47.6110632, "lon": -122.3260552 },
+    { "lat": 47.6111110, "lon": -122.3259469 },
+    { "lat": 47.6113680, "lon": -122.3261844 },
+    { "lat": 47.6113759, "lon": -122.3261917 },
+    { "lat": 47.6111959, "lon": -122.3266124 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 169510051,
+  "bounds": {
+    "minlat": 47.6110950,
+    "minlon": -122.3261844,
+    "maxlat": 47.6114580,
+    "maxlon": -122.3257172
+  },
+  "geometry": [
+    { "lat": 47.6114580, "lon": -122.3259821 },
+    { "lat": 47.6113680, "lon": -122.3261844 },
+    { "lat": 47.6111110, "lon": -122.3259469 },
+    { "lat": 47.6110950, "lon": -122.3259338 },
+    { "lat": 47.6111381, "lon": -122.3258313 },
+    { "lat": 47.6111892, "lon": -122.3257172 },
+    { "lat": 47.6114340, "lon": -122.3259327 },
+    { "lat": 47.6114260, "lon": -122.3259531 },
+    { "lat": 47.6114580, "lon": -122.3259821 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 173339778,
+  "bounds": {
+    "minlat": 47.6094334,
+    "minlon": -122.3390745,
+    "maxlat": 47.6098554,
+    "maxlon": -122.3384612
+  },
+  "geometry": [
+    { "lat": 47.6097040, "lon": -122.3390745 },
+    { "lat": 47.6098554, "lon": -122.3387056 },
+    { "lat": 47.6095848, "lon": -122.3384612 },
+    { "lat": 47.6094334, "lon": -122.3388301 },
+    { "lat": 47.6097040, "lon": -122.3390745 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1500",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "2nd Avenue",
+    "amenity": "parking",
+    "building": "parking",
+    "building:levels": "8",
+    "fee": "yes",
+    "name": "West Edge Garage",
+    "opening_hours": "Mo-Fr 06:00-19:00; Sa,Su 07:00-19:00",
+    "parking": "multi-storey",
+    "source": "King County GIS;data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=1975700460;https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=1468713530",
+    "start_date": "1963"
+  }
+},
+{
+  "type": "way",
+  "id": 173341060,
+  "bounds": {
+    "minlat": 47.6084358,
+    "minlon": -122.3382901,
+    "maxlat": 47.6090061,
+    "maxlon": -122.3375370
+  },
+  "geometry": [
+    { "lat": 47.6089929, "lon": -122.3379496 },
+    { "lat": 47.6090061, "lon": -122.3379180 },
+    { "lat": 47.6085898, "lon": -122.3375370 },
+    { "lat": 47.6084358, "lon": -122.3379081 },
+    { "lat": 47.6088497, "lon": -122.3382901 },
+    { "lat": 47.6088643, "lon": -122.3382555 },
+    { "lat": 47.6089929, "lon": -122.3379496 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "8",
+    "fee": "yes",
+    "height": "29",
+    "name": "Sorreano Parking Garage",
+    "parking": "multi-storey",
+    "source": "data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=1975700515",
+    "start_date": "1969"
+  }
+},
+{
+  "type": "way",
+  "id": 174855259,
+  "bounds": {
+    "minlat": 47.6189948,
+    "minlon": -122.3303175,
+    "maxlat": 47.6196003,
+    "maxlon": -122.3296611
+  },
+  "geometry": [
+    { "lat": 47.6194843, "lon": -122.3296612 },
+    { "lat": 47.6189948, "lon": -122.3303001 },
+    { "lat": 47.6189993, "lon": -122.3303169 },
+    { "lat": 47.6194753, "lon": -122.3303175 },
+    { "lat": 47.6194761, "lon": -122.3298990 },
+    { "lat": 47.6196001, "lon": -122.3298993 },
+    { "lat": 47.6196003, "lon": -122.3296611 },
+    { "lat": 47.6194843, "lon": -122.3296612 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "yes",
+    "operator": "United Parking",
+    "parking": "surface",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "way",
+  "id": 175460651,
+  "bounds": {
+    "minlat": 47.6182612,
+    "minlon": -122.3361356,
+    "maxlat": 47.6184405,
+    "maxlon": -122.3355769
+  },
+  "geometry": [
+    { "lat": 47.6184337, "lon": -122.3361356 },
+    { "lat": 47.6184405, "lon": -122.3355769 },
+    { "lat": 47.6182612, "lon": -122.3358025 },
+    { "lat": 47.6184337, "lon": -122.3361356 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 175465902,
+  "bounds": {
+    "minlat": 47.6182029,
+    "minlon": -122.3369353,
+    "maxlat": 47.6184381,
+    "maxlon": -122.3363350
+  },
+  "geometry": [
+    { "lat": 47.6182029, "lon": -122.3366108 },
+    { "lat": 47.6183935, "lon": -122.3369353 },
+    { "lat": 47.6184381, "lon": -122.3368678 },
+    { "lat": 47.6184370, "lon": -122.3364095 },
+    { "lat": 47.6184225, "lon": -122.3363550 },
+    { "lat": 47.6184177, "lon": -122.3363350 },
+    { "lat": 47.6182029, "lon": -122.3366108 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "parking": "rooftop",
+    "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0660001420",
+    "start_date": "1928"
+  }
+},
+{
+  "type": "way",
+  "id": 176020075,
+  "bounds": {
+    "minlat": 47.6197439,
+    "minlon": -122.3328659,
+    "maxlat": 47.6200646,
+    "maxlon": -122.3323649
+  },
+  "geometry": [
+    { "lat": 47.6197439, "lon": -122.3328659 },
+    { "lat": 47.6200646, "lon": -122.3328659 },
+    { "lat": 47.6200646, "lon": -122.3325669 },
+    { "lat": 47.6200646, "lon": -122.3323649 },
+    { "lat": 47.6197439, "lon": -122.3323649 },
+    { "lat": 47.6197439, "lon": -122.3328659 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 176074220,
+  "bounds": {
+    "minlat": 47.6130619,
+    "minlon": -122.3371655,
+    "maxlat": 47.6134787,
+    "maxlon": -122.3365109
+  },
+  "geometry": [
+    { "lat": 47.6133560, "lon": -122.3371655 },
+    { "lat": 47.6134173, "lon": -122.3370820 },
+    { "lat": 47.6134787, "lon": -122.3369986 },
+    { "lat": 47.6131526, "lon": -122.3365109 },
+    { "lat": 47.6131073, "lon": -122.3366178 },
+    { "lat": 47.6130619, "lon": -122.3367249 },
+    { "lat": 47.6133560, "lon": -122.3371655 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:country": "US",
+    "addr:housenumber": "1805",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "6th Avenue",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "Midtown Parking Lot 60",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 176238012,
+  "bounds": {
+    "minlat": 47.6197776,
+    "minlon": -122.3370348,
+    "maxlat": 47.6202813,
+    "maxlon": -122.3365899
+  },
+  "geometry": [
+    { "lat": 47.6202807, "lon": -122.3370226 },
+    { "lat": 47.6202808, "lon": -122.3369372 },
+    { "lat": 47.6202813, "lon": -122.3366400 },
+    { "lat": 47.6202813, "lon": -122.3366069 },
+    { "lat": 47.6198468, "lon": -122.3366054 },
+    { "lat": 47.6198469, "lon": -122.3365902 },
+    { "lat": 47.6197778, "lon": -122.3365899 },
+    { "lat": 47.6197776, "lon": -122.3366925 },
+    { "lat": 47.6197898, "lon": -122.3366926 },
+    { "lat": 47.6197892, "lon": -122.3370338 },
+    { "lat": 47.6200710, "lon": -122.3370348 },
+    { "lat": 47.6200710, "lon": -122.3370219 },
+    { "lat": 47.6202807, "lon": -122.3370226 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "layer": "1",
+    "parking": "rooftop"
+  }
+},
+{
+  "type": "way",
+  "id": 176528770,
+  "bounds": {
+    "minlat": 47.6144184,
+    "minlon": -122.3334894,
+    "maxlat": 47.6145868,
+    "maxlon": -122.3332258
+  },
+  "geometry": [
+    { "lat": 47.6144184, "lon": -122.3334635 },
+    { "lat": 47.6144400, "lon": -122.3334894 },
+    { "lat": 47.6145868, "lon": -122.3333029 },
+    { "lat": 47.6145231, "lon": -122.3332258 },
+    { "lat": 47.6144184, "lon": -122.3334635 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "operator": "Diamond",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 184253784,
+  "bounds": {
+    "minlat": 47.6028263,
+    "minlon": -122.3347188,
+    "maxlat": 47.6034068,
+    "maxlon": -122.3339516
+  },
+  "geometry": [
+    { "lat": 47.6032483, "lon": -122.3347188 },
+    { "lat": 47.6028263, "lon": -122.3343353 },
+    { "lat": 47.6029858, "lon": -122.3339516 },
+    { "lat": 47.6033690, "lon": -122.3342993 },
+    { "lat": 47.6034068, "lon": -122.3343336 },
+    { "lat": 47.6032483, "lon": -122.3347188 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "714",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "1st Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "2",
+    "fee": "yes",
+    "parking": "multi-storey",
+    "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0939000175",
+    "source:addr:id": "435410",
+    "start_date": "1958"
+  }
+},
+{
+  "type": "way",
+  "id": 184526182,
+  "bounds": {
+    "minlat": 47.6062001,
+    "minlon": -122.3287258,
+    "maxlat": 47.6071055,
+    "maxlon": -122.3273528
+  },
+  "geometry": [
+    { "lat": 47.6067460, "lon": -122.3287258 },
+    { "lat": 47.6071055, "lon": -122.3278578 },
+    { "lat": 47.6065562, "lon": -122.3273528 },
+    { "lat": 47.6062001, "lon": -122.3282356 },
+    { "lat": 47.6067460, "lon": -122.3287258 }
+  ],
+  "tags": {
+    "access": "customers",
+    "addr:city": "Seattle",
+    "addr:housenumber": "751",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "Marion Street",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "Polyclinic Parking Garage",
+    "parking": "surface",
+    "source": "King County GIS"
+  }
+},
+{
+  "type": "way",
+  "id": 184526352,
+  "bounds": {
+    "minlat": 47.6091794,
+    "minlon": -122.3266267,
+    "maxlat": 47.6096132,
+    "maxlon": -122.3259233
+  },
+  "geometry": [
+    { "lat": 47.6094391, "lon": -122.3266267 },
+    { "lat": 47.6094007, "lon": -122.3265872 },
+    { "lat": 47.6091794, "lon": -122.3263909 },
+    { "lat": 47.6092623, "lon": -122.3261947 },
+    { "lat": 47.6092027, "lon": -122.3261419 },
+    { "lat": 47.6092945, "lon": -122.3259233 },
+    { "lat": 47.6096132, "lon": -122.3262150 },
+    { "lat": 47.6094391, "lon": -122.3266267 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "supervised": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 184526905,
+  "bounds": {
+    "minlat": 47.6021153,
+    "minlon": -122.3348010,
+    "maxlat": 47.6024137,
+    "maxlon": -122.3343518
+  },
+  "geometry": [
+    { "lat": 47.6024137, "lon": -122.3343608 },
+    { "lat": 47.6022311, "lon": -122.3348010 },
+    { "lat": 47.6021166, "lon": -122.3348005 },
+    { "lat": 47.6021163, "lon": -122.3346931 },
+    { "lat": 47.6021153, "lon": -122.3343518 },
+    { "lat": 47.6023213, "lon": -122.3343585 },
+    { "lat": 47.6024137, "lon": -122.3343608 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 184870422,
+  "bounds": {
+    "minlat": 47.6084759,
+    "minlon": -122.3427721,
+    "maxlat": 47.6092010,
+    "maxlon": -122.3416219
+  },
+  "geometry": [
+    { "lat": 47.6090332, "lon": -122.3427721 },
+    { "lat": 47.6091138, "lon": -122.3425811 },
+    { "lat": 47.6092010, "lon": -122.3423741 },
+    { "lat": 47.6090683, "lon": -122.3422511 },
+    { "lat": 47.6091068, "lon": -122.3421597 },
+    { "lat": 47.6090963, "lon": -122.3421499 },
+    { "lat": 47.6090722, "lon": -122.3421276 },
+    { "lat": 47.6090513, "lon": -122.3421082 },
+    { "lat": 47.6090328, "lon": -122.3421519 },
+    { "lat": 47.6090130, "lon": -122.3421990 },
+    { "lat": 47.6089775, "lon": -122.3421660 },
+    { "lat": 47.6089911, "lon": -122.3421336 },
+    { "lat": 47.6089836, "lon": -122.3421266 },
+    { "lat": 47.6090610, "lon": -122.3419429 },
+    { "lat": 47.6088590, "lon": -122.3417556 },
+    { "lat": 47.6087786, "lon": -122.3416807 },
+    { "lat": 47.6087158, "lon": -122.3416219 },
+    { "lat": 47.6084763, "lon": -122.3421912 },
+    { "lat": 47.6084972, "lon": -122.3422119 },
+    { "lat": 47.6084945, "lon": -122.3422181 },
+    { "lat": 47.6084759, "lon": -122.3422607 },
+    { "lat": 47.6084836, "lon": -122.3422678 },
+    { "lat": 47.6084904, "lon": -122.3422740 },
+    { "lat": 47.6085040, "lon": -122.3422866 },
+    { "lat": 47.6090332, "lon": -122.3427721 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1531",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Western Avenue",
+    "amenity": "parking",
+    "building": "parking",
+    "capacity": "575",
+    "fee": "yes",
+    "maxheight": "2.0",
+    "name": "Pike Place Market Parking",
+    "opening_hours": "05:00-02:00",
+    "operator": "Pike Place Market",
+    "park_ride": "no",
+    "parking": "multi-storey",
+    "source": "King County GIS;data.seattle.gov",
+    "supervised": "yes",
+    "website": "https://www.pikeplacemarket.org/parking-directions/"
+  }
+},
+{
+  "type": "way",
+  "id": 190516915,
+  "bounds": {
+    "minlat": 47.6149807,
+    "minlon": -122.3411888,
+    "maxlat": 47.6153129,
+    "maxlon": -122.3407285
+  },
+  "geometry": [
+    { "lat": 47.6153129, "lon": -122.3408998 },
+    { "lat": 47.6152089, "lon": -122.3407285 },
+    { "lat": 47.6149807, "lon": -122.3410068 },
+    { "lat": 47.6150929, "lon": -122.3411888 },
+    { "lat": 47.6153129, "lon": -122.3408998 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 206858891,
+  "bounds": {
+    "minlat": 47.6092463,
+    "minlon": -122.3404472,
+    "maxlat": 47.6096831,
+    "maxlon": -122.3398104
+  },
+  "geometry": [
+    { "lat": 47.6092463, "lon": -122.3401930 },
+    { "lat": 47.6095239, "lon": -122.3404472 },
+    { "lat": 47.6096831, "lon": -122.3400646 },
+    { "lat": 47.6094055, "lon": -122.3398104 },
+    { "lat": 47.6092463, "lon": -122.3401930 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "check_date:fee": "2021-09-27",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 215409821,
+  "bounds": {
+    "minlat": 47.6167181,
+    "minlon": -122.3266501,
+    "maxlat": 47.6168551,
+    "maxlon": -122.3264325
+  },
+  "geometry": [
+    { "lat": 47.6168548, "lon": -122.3266501 },
+    { "lat": 47.6168551, "lon": -122.3264371 },
+    { "lat": 47.6167193, "lon": -122.3264325 },
+    { "lat": 47.6167181, "lon": -122.3266483 },
+    { "lat": 47.6168548, "lon": -122.3266501 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 223171636,
+  "bounds": {
+    "minlat": 47.6079074,
+    "minlon": -122.3361637,
+    "maxlat": 47.6083549,
+    "maxlon": -122.3355074
+  },
+  "geometry": [
+    { "lat": 47.6083549, "lon": -122.3357504 },
+    { "lat": 47.6081089, "lon": -122.3355335 },
+    { "lat": 47.6081067, "lon": -122.3355390 },
+    { "lat": 47.6080708, "lon": -122.3355074 },
+    { "lat": 47.6080401, "lon": -122.3355840 },
+    { "lat": 47.6079287, "lon": -122.3358610 },
+    { "lat": 47.6079074, "lon": -122.3359152 },
+    { "lat": 47.6081893, "lon": -122.3361637 },
+    { "lat": 47.6083549, "lon": -122.3357504 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building": "garage",
+    "building:levels": "7",
+    "fee": "yes",
+    "name": "Cobb Garage",
+    "parking": "multi-storey",
+    "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=1974700105",
+    "start_date": "1966"
+  }
+},
+{
+  "type": "way",
+  "id": 223423537,
+  "bounds": {
+    "minlat": 47.6155967,
+    "minlon": -122.3277779,
+    "maxlat": 47.6157475,
+    "maxlon": -122.3273675
+  },
+  "geometry": [
+    { "lat": 47.6157475, "lon": -122.3277771 },
+    { "lat": 47.6157464, "lon": -122.3273675 },
+    { "lat": 47.6155967, "lon": -122.3273683 },
+    { "lat": 47.6155978, "lon": -122.3277779 },
+    { "lat": 47.6157475, "lon": -122.3277771 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 223926990,
+  "bounds": {
+    "minlat": 47.6165234,
+    "minlon": -122.3419813,
+    "maxlat": 47.6169477,
+    "maxlon": -122.3413468
+  },
+  "geometry": [
+    { "lat": 47.6165639, "lon": -122.3415711 },
+    { "lat": 47.6165234, "lon": -122.3416237 },
+    { "lat": 47.6165837, "lon": -122.3417258 },
+    { "lat": 47.6167347, "lon": -122.3419813 },
+    { "lat": 47.6169477, "lon": -122.3417045 },
+    { "lat": 47.6167364, "lon": -122.3413468 },
+    { "lat": 47.6166928, "lon": -122.3414035 },
+    { "lat": 47.6165639, "lon": -122.3415711 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "2200",
+    "addr:postcode": "98121",
+    "addr:state": "WA",
+    "addr:street": "6th Avenue",
+    "amenity": "parking",
+    "building": "parking",
+    "building:levels": "4",
+    "description": "Monthly & Tenant Parking Only",
+    "fee": "yes",
+    "name": "Denny Building Garage",
+    "opening_hours": "Mo-Fr 13:30-20:00; Sa,Su 08:00-17:00",
+    "parking": "multi-storey",
+    "phone": "+1-206-381-1789",
+    "source": "King County GIS;data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0660000110",
+    "start_date": "1968",
+    "website": "https://lots.impark.com/imp"
+  }
+},
+{
+  "type": "way",
+  "id": 223928490,
+  "bounds": {
+    "minlat": 47.6139119,
+    "minlon": -122.3396693,
+    "maxlat": 47.6144298,
+    "maxlon": -122.3388740
+  },
+  "geometry": [
+    { "lat": 47.6144237, "lon": -122.3394198 },
+    { "lat": 47.6144298, "lon": -122.3394119 },
+    { "lat": 47.6143975, "lon": -122.3393577 },
+    { "lat": 47.6143910, "lon": -122.3393656 },
+    { "lat": 47.6141309, "lon": -122.3389227 },
+    { "lat": 47.6141334, "lon": -122.3389192 },
+    { "lat": 47.6141362, "lon": -122.3389152 },
+    { "lat": 47.6141129, "lon": -122.3388740 },
+    { "lat": 47.6141065, "lon": -122.3388743 },
+    { "lat": 47.6140925, "lon": -122.3388744 },
+    { "lat": 47.6140694, "lon": -122.3389042 },
+    { "lat": 47.6140733, "lon": -122.3389109 },
+    { "lat": 47.6140266, "lon": -122.3389712 },
+    { "lat": 47.6140176, "lon": -122.3389827 },
+    { "lat": 47.6139119, "lon": -122.3391191 },
+    { "lat": 47.6139175, "lon": -122.3392024 },
+    { "lat": 47.6139525, "lon": -122.3392581 },
+    { "lat": 47.6141813, "lon": -122.3396449 },
+    { "lat": 47.6142039, "lon": -122.3396157 },
+    { "lat": 47.6142356, "lon": -122.3396693 },
+    { "lat": 47.6144237, "lon": -122.3394198 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "name": "Westin Parking",
+    "parking": "multi-storey",
+    "source": "data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0659000890",
+    "start_date": "2000"
+  }
+},
+{
+  "type": "way",
+  "id": 223928504,
+  "bounds": {
+    "minlat": 47.6163483,
+    "minlon": -122.3373552,
+    "maxlat": 47.6170149,
+    "maxlon": -122.3362902
+  },
+  "geometry": [
+    { "lat": 47.6170029, "lon": -122.3369904 },
+    { "lat": 47.6165970, "lon": -122.3362902 },
+    { "lat": 47.6165489, "lon": -122.3363516 },
+    { "lat": 47.6163483, "lon": -122.3366073 },
+    { "lat": 47.6164391, "lon": -122.3367640 },
+    { "lat": 47.6165073, "lon": -122.3368816 },
+    { "lat": 47.6167818, "lon": -122.3373552 },
+    { "lat": 47.6170020, "lon": -122.3370740 },
+    { "lat": 47.6170103, "lon": -122.3370596 },
+    { "lat": 47.6170148, "lon": -122.3370419 },
+    { "lat": 47.6170149, "lon": -122.3370231 },
+    { "lat": 47.6170108, "lon": -122.3370052 },
+    { "lat": 47.6170029, "lon": -122.3369904 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "parking": "multi-storey",
+    "source": "https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=-546988452",
+    "start_date": "1948"
+  }
+},
+{
+  "type": "way",
+  "id": 223937038,
+  "bounds": {
+    "minlat": 47.6132466,
+    "minlon": -122.3364904,
+    "maxlat": 47.6136208,
+    "maxlon": -122.3358523
+  },
+  "geometry": [
+    { "lat": 47.6134176, "lon": -122.3358523 },
+    { "lat": 47.6132466, "lon": -122.3362625 },
+    { "lat": 47.6133931, "lon": -122.3364904 },
+    { "lat": 47.6136208, "lon": -122.3361683 },
+    { "lat": 47.6134176, "lon": -122.3358523 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building": "parking",
+    "building:levels": "6",
+    "name": "Midtown Parking",
+    "name:en": "Midtown Parking",
+    "parking": "multi-storey",
+    "source": "data.seattle.gov;https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=-1084543543",
+    "start_date": "1925"
+  }
+},
+{
+  "type": "way",
+  "id": 226321774,
+  "bounds": {
+    "minlat": 47.6040469,
+    "minlon": -122.3291293,
+    "maxlat": 47.6047285,
+    "maxlon": -122.3283218
+  },
+  "geometry": [
+    { "lat": 47.6045017, "lon": -122.3290929 },
+    { "lat": 47.6045125, "lon": -122.3290651 },
+    { "lat": 47.6045359, "lon": -122.3290883 },
+    { "lat": 47.6045365, "lon": -122.3291206 },
+    { "lat": 47.6045953, "lon": -122.3291293 },
+    { "lat": 47.6045986, "lon": -122.3290957 },
+    { "lat": 47.6046045, "lon": -122.3290790 },
+    { "lat": 47.6046176, "lon": -122.3290920 },
+    { "lat": 47.6046340, "lon": -122.3290530 },
+    { "lat": 47.6047285, "lon": -122.3288282 },
+    { "lat": 47.6047215, "lon": -122.3288223 },
+    { "lat": 47.6047117, "lon": -122.3287471 },
+    { "lat": 47.6047150, "lon": -122.3287388 },
+    { "lat": 47.6046593, "lon": -122.3286883 },
+    { "lat": 47.6045391, "lon": -122.3285791 },
+    { "lat": 47.6045293, "lon": -122.3285994 },
+    { "lat": 47.6042757, "lon": -122.3283669 },
+    { "lat": 47.6042265, "lon": -122.3283218 },
+    { "lat": 47.6041807, "lon": -122.3283378 },
+    { "lat": 47.6040926, "lon": -122.3285541 },
+    { "lat": 47.6040469, "lon": -122.3286661 },
+    { "lat": 47.6040632, "lon": -122.3286992 },
+    { "lat": 47.6045017, "lon": -122.3290929 }
+  ],
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "609",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "6th Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "9",
+    "fee": "yes",
+    "name": "SeaPark",
+    "opening_hours": "Mo-Fr 06:00-22:00",
+    "parking": "multi-storey",
+    "phone": "+1-206-381-1789",
+    "source": "King County GIS;data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0942000760",
+    "start_date": "1993",
+    "surface": "concrete",
+    "website": "https://abmparking.com/facilities/seapark-garage/"
+  }
+},
+{
+  "type": "way",
+  "id": 226323014,
+  "bounds": {
+    "minlat": 47.6025926,
+    "minlon": -122.3278721,
+    "maxlat": 47.6033132,
+    "maxlon": -122.3269584
+  },
+  "geometry": [
+    { "lat": 47.6027632, "lon": -122.3269584 },
+    { "lat": 47.6025926, "lon": -122.3273678 },
+    { "lat": 47.6026935, "lon": -122.3274604 },
+    { "lat": 47.6030188, "lon": -122.3277587 },
+    { "lat": 47.6031425, "lon": -122.3278721 },
+    { "lat": 47.6033132, "lon": -122.3274628 },
+    { "lat": 47.6027982, "lon": -122.3269905 },
+    { "lat": 47.6027632, "lon": -122.3269584 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "415",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "6th Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "9",
+    "fee": "yes",
+    "name": "Goat Hill Parking Garage",
+    "opening_hours": "Mo-Fr 05:30-21:30",
+    "parking": "multi-storey",
+    "phone": "+1-206-652-0849",
+    "source": "King County GIS;data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0942001050",
+    "start_date": "2005",
+    "website": "https://parkwithdiamond.com/facilities/goat-hill/"
+  }
+},
+{
+  "type": "way",
+  "id": 232079584,
+  "bounds": {
+    "minlat": 47.6106166,
+    "minlon": -122.3399096,
+    "maxlat": 47.6113882,
+    "maxlon": -122.3389567
+  },
+  "geometry": [
+    { "lat": 47.6113501, "lon": -122.3397821 },
+    { "lat": 47.6113659, "lon": -122.3397515 },
+    { "lat": 47.6113778, "lon": -122.3397172 },
+    { "lat": 47.6113853, "lon": -122.3396803 },
+    { "lat": 47.6113882, "lon": -122.3396420 },
+    { "lat": 47.6113864, "lon": -122.3396035 },
+    { "lat": 47.6113800, "lon": -122.3395662 },
+    { "lat": 47.6113691, "lon": -122.3395311 },
+    { "lat": 47.6113542, "lon": -122.3394996 },
+    { "lat": 47.6113357, "lon": -122.3394725 },
+    { "lat": 47.6110110, "lon": -122.3391738 },
+    { "lat": 47.6109864, "lon": -122.3391514 },
+    { "lat": 47.6107747, "lon": -122.3389567 },
+    { "lat": 47.6106166, "lon": -122.3393380 },
+    { "lat": 47.6112491, "lon": -122.3399096 },
+    { "lat": 47.6112897, "lon": -122.3398583 },
+    { "lat": 47.6113501, "lon": -122.3397821 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "9",
+    "fee": "yes",
+    "name": "Third and Stewart Garage",
+    "opening_hours": "Mo-Su,PH 09:00+",
+    "parking": "multi-storey",
+    "source": "data.seattle.gov;https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=-451944633",
+    "start_date": "1959"
+  }
+},
+{
+  "type": "way",
+  "id": 232080288,
+  "bounds": {
+    "minlat": 47.6050690,
+    "minlon": -122.3384634,
+    "maxlat": 47.6057837,
+    "maxlon": -122.3375813
+  },
+  "geometry": [
+    { "lat": 47.6052230, "lon": -122.3375813 },
+    { "lat": 47.6050690, "lon": -122.3379552 },
+    { "lat": 47.6056301, "lon": -122.3384634 },
+    { "lat": 47.6057837, "lon": -122.3380984 },
+    { "lat": 47.6053958, "lon": -122.3377383 },
+    { "lat": 47.6053844, "lon": -122.3377280 },
+    { "lat": 47.6052230, "lon": -122.3375813 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "4",
+    "parking": "multi-storey",
+    "source": "data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=7666202510",
+    "start_date": "1983"
+  }
+},
+{
+  "type": "way",
+  "id": 232080295,
+  "bounds": {
+    "minlat": 47.6071277,
+    "minlon": -122.3335585,
+    "maxlat": 47.6078516,
+    "maxlon": -122.3326487
+  },
+  "geometry": [
+    { "lat": 47.6076816, "lon": -122.3335585 },
+    { "lat": 47.6078516, "lon": -122.3331448 },
+    { "lat": 47.6073005, "lon": -122.3326487 },
+    { "lat": 47.6071277, "lon": -122.3330628 },
+    { "lat": 47.6076816, "lon": -122.3335585 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "415",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Seneca Street",
+    "amenity": "parking",
+    "building": "parking",
+    "building:levels": "8",
+    "building:material": "brick",
+    "fee": "yes",
+    "name": "Olympic Garage",
+    "opening_hours": "24/7",
+    "parking": "multi-storey",
+    "phone": "+1-206-682-1238",
+    "source": "data.seattle.gov;https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=0942000170",
+    "start_date": "1964",
+    "website": "https://aceparking.com/find-parking"
+  }
+},
+{
+  "type": "way",
+  "id": 236754240,
+  "bounds": {
+    "minlat": 47.6136113,
+    "minlon": -122.3273952,
+    "maxlat": 47.6137220,
+    "maxlon": -122.3269630
+  },
+  "geometry": [
+    { "lat": 47.6136118, "lon": -122.3269633 },
+    { "lat": 47.6136113, "lon": -122.3271582 },
+    { "lat": 47.6136451, "lon": -122.3271587 },
+    { "lat": 47.6136457, "lon": -122.3272388 },
+    { "lat": 47.6136196, "lon": -122.3272396 },
+    { "lat": 47.6136194, "lon": -122.3273323 },
+    { "lat": 47.6136898, "lon": -122.3273952 },
+    { "lat": 47.6136913, "lon": -122.3273912 },
+    { "lat": 47.6136915, "lon": -122.3272312 },
+    { "lat": 47.6137063, "lon": -122.3272314 },
+    { "lat": 47.6137063, "lon": -122.3271554 },
+    { "lat": 47.6137220, "lon": -122.3271558 },
+    { "lat": 47.6137218, "lon": -122.3269635 },
+    { "lat": 47.6136795, "lon": -122.3269630 },
+    { "lat": 47.6136118, "lon": -122.3269633 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface",
+    "source": "data.seattle.gov"
+  }
+},
+{
+  "type": "way",
+  "id": 236754252,
+  "bounds": {
+    "minlat": 47.6059949,
+    "minlon": -122.3278550,
+    "maxlat": 47.6062050,
+    "maxlon": -122.3275490
+  },
+  "geometry": [
+    { "lat": 47.6062050, "lon": -122.3276714 },
+    { "lat": 47.6060713, "lon": -122.3275490 },
+    { "lat": 47.6059949, "lon": -122.3277326 },
+    { "lat": 47.6061286, "lon": -122.3278550 },
+    { "lat": 47.6062050, "lon": -122.3276714 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "street_side",
+    "source": "data.seattle.gov"
+  }
+},
+{
+  "type": "way",
+  "id": 239631204,
+  "bounds": {
+    "minlat": 47.6047538,
+    "minlon": -122.3392233,
+    "maxlat": 47.6055345,
+    "maxlon": -122.3381884
+  },
+  "geometry": [
+    { "lat": 47.6055345, "lon": -122.3387169 },
+    { "lat": 47.6049688, "lon": -122.3381884 },
+    { "lat": 47.6047538, "lon": -122.3386948 },
+    { "lat": 47.6053194, "lon": -122.3392233 },
+    { "lat": 47.6055345, "lon": -122.3387169 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "Republic Parking",
+    "operator": "Republic Parking",
+    "operator:type": "private",
+    "operator:wikidata": "Q7314409",
+    "operator:wikipedia": "en:Republic Parking System",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239699004,
+  "bounds": {
+    "minlat": 47.6186570,
+    "minlon": -122.3434296,
+    "maxlat": 47.6194735,
+    "maxlon": -122.3430858
+  },
+  "geometry": [
+    { "lat": 47.6194735, "lon": -122.3430935 },
+    { "lat": 47.6189062, "lon": -122.3430858 },
+    { "lat": 47.6189062, "lon": -122.3431126 },
+    { "lat": 47.6186570, "lon": -122.3431130 },
+    { "lat": 47.6186579, "lon": -122.3432380 },
+    { "lat": 47.6186924, "lon": -122.3433014 },
+    { "lat": 47.6187243, "lon": -122.3433339 },
+    { "lat": 47.6187957, "lon": -122.3433675 },
+    { "lat": 47.6188687, "lon": -122.3433842 },
+    { "lat": 47.6189385, "lon": -122.3433953 },
+    { "lat": 47.6192063, "lon": -122.3434088 },
+    { "lat": 47.6194735, "lon": -122.3434296 },
+    { "lat": 47.6194735, "lon": -122.3432746 },
+    { "lat": 47.6194735, "lon": -122.3430935 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239699008,
+  "bounds": {
+    "minlat": 47.6186574,
+    "minlon": -122.3440319,
+    "maxlat": 47.6188400,
+    "maxlon": -122.3439146
+  },
+  "geometry": [
+    { "lat": 47.6188396, "lon": -122.3439146 },
+    { "lat": 47.6186574, "lon": -122.3439161 },
+    { "lat": 47.6186578, "lon": -122.3440319 },
+    { "lat": 47.6188400, "lon": -122.3440304 },
+    { "lat": 47.6188396, "lon": -122.3439146 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239699020,
+  "bounds": {
+    "minlat": 47.6191424,
+    "minlon": -122.3429979,
+    "maxlat": 47.6194710,
+    "maxlon": -122.3426243
+  },
+  "geometry": [
+    { "lat": 47.6191424, "lon": -122.3426243 },
+    { "lat": 47.6191424, "lon": -122.3429133 },
+    { "lat": 47.6191766, "lon": -122.3429133 },
+    { "lat": 47.6191766, "lon": -122.3429979 },
+    { "lat": 47.6192020, "lon": -122.3429979 },
+    { "lat": 47.6194062, "lon": -122.3429979 },
+    { "lat": 47.6194062, "lon": -122.3429870 },
+    { "lat": 47.6194063, "lon": -122.3429760 },
+    { "lat": 47.6194447, "lon": -122.3429759 },
+    { "lat": 47.6194710, "lon": -122.3429759 },
+    { "lat": 47.6194710, "lon": -122.3426243 },
+    { "lat": 47.6191424, "lon": -122.3426243 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239699022,
+  "bounds": {
+    "minlat": 47.6181796,
+    "minlon": -122.3431145,
+    "maxlat": 47.6184668,
+    "maxlon": -122.3426159
+  },
+  "geometry": [
+    { "lat": 47.6184668, "lon": -122.3431145 },
+    { "lat": 47.6181796, "lon": -122.3426238 },
+    { "lat": 47.6183707, "lon": -122.3426177 },
+    { "lat": 47.6184278, "lon": -122.3426159 },
+    { "lat": 47.6184304, "lon": -122.3426690 },
+    { "lat": 47.6183096, "lon": -122.3426727 },
+    { "lat": 47.6184304, "lon": -122.3428785 },
+    { "lat": 47.6184661, "lon": -122.3428810 },
+    { "lat": 47.6184668, "lon": -122.3431145 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 239830840,
+  "bounds": {
+    "minlat": 47.6143164,
+    "minlon": -122.3442016,
+    "maxlat": 47.6147442,
+    "maxlon": -122.3435660
+  },
+  "geometry": [
+    { "lat": 47.6147442, "lon": -122.3439099 },
+    { "lat": 47.6145422, "lon": -122.3435660 },
+    { "lat": 47.6143164, "lon": -122.3438577 },
+    { "lat": 47.6145184, "lon": -122.3442016 },
+    { "lat": 47.6147442, "lon": -122.3439099 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "operator": "Key Park Northwest",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239830841,
+  "bounds": {
+    "minlat": 47.6148025,
+    "minlon": -122.3442141,
+    "maxlat": 47.6150551,
+    "maxlon": -122.3438122
+  },
+  "geometry": [
+    { "lat": 47.6149829, "lon": -122.3442141 },
+    { "lat": 47.6150551, "lon": -122.3441214 },
+    { "lat": 47.6148747, "lon": -122.3438122 },
+    { "lat": 47.6148025, "lon": -122.3439049 },
+    { "lat": 47.6149829, "lon": -122.3442141 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239900327,
+  "bounds": {
+    "minlat": 47.6162761,
+    "minlon": -122.3413589,
+    "maxlat": 47.6167322,
+    "maxlon": -122.3406062
+  },
+  "geometry": [
+    { "lat": 47.6162761, "lon": -122.3406673 },
+    { "lat": 47.6166852, "lon": -122.3413589 },
+    { "lat": 47.6167322, "lon": -122.3412978 },
+    { "lat": 47.6163230, "lon": -122.3406062 },
+    { "lat": 47.6162761, "lon": -122.3406673 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239900328,
+  "bounds": {
+    "minlat": 47.6149386,
+    "minlon": -122.3425465,
+    "maxlat": 47.6150724,
+    "maxlon": -122.3423332
+  },
+  "geometry": [
+    { "lat": 47.6149386, "lon": -122.3423855 },
+    { "lat": 47.6150310, "lon": -122.3425465 },
+    { "lat": 47.6150724, "lon": -122.3424942 },
+    { "lat": 47.6149800, "lon": -122.3423332 },
+    { "lat": 47.6149386, "lon": -122.3423855 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239900330,
+  "bounds": {
+    "minlat": 47.6153525,
+    "minlon": -122.3413362,
+    "maxlat": 47.6155315,
+    "maxlon": -122.3410545
+  },
+  "geometry": [
+    { "lat": 47.6154771, "lon": -122.3413362 },
+    { "lat": 47.6155315, "lon": -122.3412656 },
+    { "lat": 47.6154069, "lon": -122.3410545 },
+    { "lat": 47.6153525, "lon": -122.3411252 },
+    { "lat": 47.6154771, "lon": -122.3413362 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239900331,
+  "bounds": {
+    "minlat": 47.6171877,
+    "minlon": -122.3389775,
+    "maxlat": 47.6174024,
+    "maxlon": -122.3386574
+  },
+  "geometry": [
+    { "lat": 47.6172923, "lon": -122.3389775 },
+    { "lat": 47.6174024, "lon": -122.3388396 },
+    { "lat": 47.6172989, "lon": -122.3386574 },
+    { "lat": 47.6171877, "lon": -122.3387989 },
+    { "lat": 47.6172923, "lon": -122.3389775 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "way",
+  "id": 239900333,
+  "bounds": {
+    "minlat": 47.6145550,
+    "minlon": -122.3422414,
+    "maxlat": 47.6148654,
+    "maxlon": -122.3417691
+  },
+  "geometry": [
+    { "lat": 47.6146548, "lon": -122.3417691 },
+    { "lat": 47.6145550, "lon": -122.3418975 },
+    { "lat": 47.6147060, "lon": -122.3421557 },
+    { "lat": 47.6147307, "lon": -122.3421239 },
+    { "lat": 47.6147587, "lon": -122.3421717 },
+    { "lat": 47.6147466, "lon": -122.3421873 },
+    { "lat": 47.6147782, "lon": -122.3422414 },
+    { "lat": 47.6148654, "lon": -122.3421292 },
+    { "lat": 47.6146548, "lon": -122.3417691 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239939824,
+  "bounds": {
+    "minlat": 47.6126605,
+    "minlon": -122.3432240,
+    "maxlat": 47.6132015,
+    "maxlon": -122.3424236
+  },
+  "geometry": [
+    { "lat": 47.6126605, "lon": -122.3430387 },
+    { "lat": 47.6127696, "lon": -122.3432240 },
+    { "lat": 47.6129896, "lon": -122.3429391 },
+    { "lat": 47.6131440, "lon": -122.3427392 },
+    { "lat": 47.6131348, "lon": -122.3427237 },
+    { "lat": 47.6131008, "lon": -122.3426660 },
+    { "lat": 47.6132015, "lon": -122.3425357 },
+    { "lat": 47.6131355, "lon": -122.3424236 },
+    { "lat": 47.6126605, "lon": -122.3430387 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "brand": "Diamond Parking",
+    "brand:wikidata": "Q5270887",
+    "fee": "yes",
+    "name": "Diamond Parking",
+    "operator": "Diamond Parking",
+    "operator:type": "private",
+    "operator:wikidata": "Q5270887",
+    "operator:wikipedia": "en:Diamond Parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 239939830,
+  "bounds": {
+    "minlat": 47.6137013,
+    "minlon": -122.3402347,
+    "maxlat": 47.6140312,
+    "maxlon": -122.3397653
+  },
+  "geometry": [
+    { "lat": 47.6138049, "lon": -122.3402347 },
+    { "lat": 47.6140312, "lon": -122.3399493 },
+    { "lat": 47.6139248, "lon": -122.3397653 },
+    { "lat": 47.6137013, "lon": -122.3400550 },
+    { "lat": 47.6138049, "lon": -122.3402347 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "2021",
+    "addr:postcode": "98121",
+    "addr:state": "WA",
+    "addr:street": "5th Avenue",
+    "amenity": "parking",
+    "brand": "Diamond Parking",
+    "brand:wikidata": "Q5270887",
+    "fee": "yes",
+    "name": "Diamond Parking",
+    "operator": "Diamond Parking",
+    "operator:type": "private",
+    "operator:wikidata": "Q5270887",
+    "operator:wikipedia": "en:Diamond Parking",
+    "parking": "surface",
+    "phone": "+1-206-284-6303",
+    "website": "https://www.diamondparking.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 239939832,
+  "bounds": {
+    "minlat": 47.6168470,
+    "minlon": -122.3364768,
+    "maxlat": 47.6172908,
+    "maxlon": -122.3359904
+  },
+  "geometry": [
+    { "lat": 47.6168470, "lon": -122.3363077 },
+    { "lat": 47.6169407, "lon": -122.3364671 },
+    { "lat": 47.6170711, "lon": -122.3362985 },
+    { "lat": 47.6171758, "lon": -122.3364768 },
+    { "lat": 47.6172908, "lon": -122.3363280 },
+    { "lat": 47.6170925, "lon": -122.3359904 },
+    { "lat": 47.6168470, "lon": -122.3363077 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240455072,
+  "bounds": {
+    "minlat": 47.6119140,
+    "minlon": -122.3411989,
+    "maxlat": 47.6122447,
+    "maxlon": -122.3407250
+  },
+  "geometry": [
+    { "lat": 47.6122447, "lon": -122.3409124 },
+    { "lat": 47.6121336, "lon": -122.3407250 },
+    { "lat": 47.6119140, "lon": -122.3410115 },
+    { "lat": 47.6120251, "lon": -122.3411989 },
+    { "lat": 47.6122447, "lon": -122.3409124 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1931",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "3rd Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "2",
+    "fee": "yes",
+    "operator": "Diamond Parking",
+    "parking": "surface",
+    "source": "https://blue.kingcounty.com/Assessor/eRealProperty/Dashboard.aspx?ParcelNbr=1977201040",
+    "start_date": "1966"
+  }
+},
+{
+  "type": "way",
+  "id": 240455076,
+  "bounds": {
+    "minlat": 47.6113192,
+    "minlon": -122.3420586,
+    "maxlat": 47.6115859,
+    "maxlon": -122.3416911
+  },
+  "geometry": [
+    { "lat": 47.6113192, "lon": -122.3419791 },
+    { "lat": 47.6113668, "lon": -122.3420586 },
+    { "lat": 47.6115859, "lon": -122.3417706 },
+    { "lat": 47.6115383, "lon": -122.3416911 },
+    { "lat": 47.6113192, "lon": -122.3419791 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1935",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "2nd Avenue",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "Trust Parking",
+    "parking": "surface",
+    "source": "King County GIS;data.seattle.gov"
+  }
+},
+{
+  "type": "way",
+  "id": 240455092,
+  "bounds": {
+    "minlat": 47.6130361,
+    "minlon": -122.3410845,
+    "maxlat": 47.6133488,
+    "maxlon": -122.3406386
+  },
+  "geometry": [
+    { "lat": 47.6130361, "lon": -122.3409191 },
+    { "lat": 47.6131345, "lon": -122.3410845 },
+    { "lat": 47.6133488, "lon": -122.3408040 },
+    { "lat": 47.6132503, "lon": -122.3406386 },
+    { "lat": 47.6130361, "lon": -122.3409191 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240457608,
+  "bounds": {
+    "minlat": 47.6134037,
+    "minlon": -122.3366654,
+    "maxlat": 47.6137566,
+    "maxlon": -122.3361906
+  },
+  "geometry": [
+    { "lat": 47.6134037, "lon": -122.3365020 },
+    { "lat": 47.6135118, "lon": -122.3366654 },
+    { "lat": 47.6137566, "lon": -122.3363560 },
+    { "lat": 47.6136414, "lon": -122.3361906 },
+    { "lat": 47.6134037, "lon": -122.3365020 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "brand": "Impark",
+    "brand:wikidata": "Q6006077",
+    "fee": "yes",
+    "name": "Midtown Parking Lot 61",
+    "name:en": "Midtown Parking Lot 61",
+    "operator": "Impark",
+    "operator:type": "private",
+    "operator:wikidata": "Q6006077",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240457610,
+  "bounds": {
+    "minlat": 47.6136955,
+    "minlon": -122.3364620,
+    "maxlat": 47.6141410,
+    "maxlon": -122.3358020
+  },
+  "geometry": [
+    { "lat": 47.6141410, "lon": -122.3361306 },
+    { "lat": 47.6139292, "lon": -122.3358020 },
+    { "lat": 47.6136955, "lon": -122.3361334 },
+    { "lat": 47.6139074, "lon": -122.3364620 },
+    { "lat": 47.6141410, "lon": -122.3361306 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "Midtown Parking Lot 69",
+    "name:en": "Midtown Parking Lot 69",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240457611,
+  "bounds": {
+    "minlat": 47.6127109,
+    "minlon": -122.3387118,
+    "maxlat": 47.6131285,
+    "maxlon": -122.3380895
+  },
+  "geometry": [
+    { "lat": 47.6129307, "lon": -122.3380895 },
+    { "lat": 47.6127109, "lon": -122.3383792 },
+    { "lat": 47.6129060, "lon": -122.3387118 },
+    { "lat": 47.6131285, "lon": -122.3384275 },
+    { "lat": 47.6129307, "lon": -122.3380895 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1903",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "5th Avenue",
+    "amenity": "parking",
+    "capacity": "55",
+    "fee": "yes",
+    "name": "U-Park System #001",
+    "operator": "U-Park System",
+    "operator:type": "private",
+    "parking": "surface",
+    "payment:app": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "source": "King County GIS;data.seattle.gov",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 240457616,
+  "bounds": {
+    "minlat": 47.6179735,
+    "minlon": -122.3304239,
+    "maxlat": 47.6183405,
+    "maxlon": -122.3298696
+  },
+  "geometry": [
+    { "lat": 47.6179735, "lon": -122.3302633 },
+    { "lat": 47.6180637, "lon": -122.3304239 },
+    { "lat": 47.6183405, "lon": -122.3300585 },
+    { "lat": 47.6183369, "lon": -122.3298696 },
+    { "lat": 47.6182316, "lon": -122.3298722 },
+    { "lat": 47.6182051, "lon": -122.3299584 },
+    { "lat": 47.6179735, "lon": -122.3302633 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240576138,
+  "bounds": {
+    "minlat": 47.6153801,
+    "minlon": -122.3301196,
+    "maxlat": 47.6157386,
+    "maxlon": -122.3298077
+  },
+  "geometry": [
+    { "lat": 47.6157386, "lon": -122.3298458 },
+    { "lat": 47.6157011, "lon": -122.3298077 },
+    { "lat": 47.6153801, "lon": -122.3299074 },
+    { "lat": 47.6156154, "lon": -122.3301196 },
+    { "lat": 47.6157386, "lon": -122.3298458 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240586485,
+  "bounds": {
+    "minlat": 47.6085382,
+    "minlon": -122.3396530,
+    "maxlat": 47.6088217,
+    "maxlon": -122.3391587
+  },
+  "geometry": [
+    { "lat": 47.6085382, "lon": -122.3395384 },
+    { "lat": 47.6086622, "lon": -122.3396530 },
+    { "lat": 47.6088217, "lon": -122.3392733 },
+    { "lat": 47.6086976, "lon": -122.3391587 },
+    { "lat": 47.6085382, "lon": -122.3395384 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240586486,
+  "bounds": {
+    "minlat": 47.6100008,
+    "minlon": -122.3394349,
+    "maxlat": 47.6102642,
+    "maxlon": -122.3389708
+  },
+  "geometry": [
+    { "lat": 47.6100008, "lon": -122.3393307 },
+    { "lat": 47.6101149, "lon": -122.3394349 },
+    { "lat": 47.6102642, "lon": -122.3390750 },
+    { "lat": 47.6101501, "lon": -122.3389708 },
+    { "lat": 47.6100008, "lon": -122.3393307 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240874283,
+  "bounds": {
+    "minlat": 47.6048272,
+    "minlon": -122.3316576,
+    "maxlat": 47.6050898,
+    "maxlon": -122.3312272
+  },
+  "geometry": [
+    { "lat": 47.6049677, "lon": -122.3316576 },
+    { "lat": 47.6050898, "lon": -122.3313498 },
+    { "lat": 47.6049493, "lon": -122.3312272 },
+    { "lat": 47.6048272, "lon": -122.3315350 },
+    { "lat": 47.6049677, "lon": -122.3316576 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 240874284,
+  "bounds": {
+    "minlat": 47.6019512,
+    "minlon": -122.3290493,
+    "maxlat": 47.6022449,
+    "maxlon": -122.3285353
+  },
+  "geometry": [
+    { "lat": 47.6021191, "lon": -122.3285353 },
+    { "lat": 47.6020368, "lon": -122.3287299 },
+    { "lat": 47.6019512, "lon": -122.3289323 },
+    { "lat": 47.6020770, "lon": -122.3290493 },
+    { "lat": 47.6022449, "lon": -122.3286523 },
+    { "lat": 47.6021859, "lon": -122.3285975 },
+    { "lat": 47.6021191, "lon": -122.3285353 }
+  ],
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "400",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "4th Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "2",
+    "parking": "multi-storey",
+    "source": "King County GIS;data.seattle.gov;https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=1866752561",
+    "start_date": "1927"
+  }
+},
+{
+  "type": "way",
+  "id": 240874285,
+  "bounds": {
+    "minlat": 47.6022312,
+    "minlon": -122.3292958,
+    "maxlat": 47.6025155,
+    "maxlon": -122.3287973
+  },
+  "geometry": [
+    { "lat": 47.6023919, "lon": -122.3287973 },
+    { "lat": 47.6022312, "lon": -122.3291822 },
+    { "lat": 47.6023549, "lon": -122.3292958 },
+    { "lat": 47.6025155, "lon": -122.3289109 },
+    { "lat": 47.6023919, "lon": -122.3287973 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "name": "Demand Parking",
+    "name:en": "Demand Parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 241170229,
+  "bounds": {
+    "minlat": 47.6123221,
+    "minlon": -122.3448401,
+    "maxlat": 47.6128667,
+    "maxlon": -122.3441703
+  },
+  "geometry": [
+    { "lat": 47.6123221, "lon": -122.3444675 },
+    { "lat": 47.6125241, "lon": -122.3448062 },
+    { "lat": 47.6126467, "lon": -122.3446453 },
+    { "lat": 47.6127628, "lon": -122.3448401 },
+    { "lat": 47.6128667, "lon": -122.3447038 },
+    { "lat": 47.6125487, "lon": -122.3441703 },
+    { "lat": 47.6123221, "lon": -122.3444675 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 244468440,
+  "bounds": {
+    "minlat": 47.6072007,
+    "minlon": -122.3398089,
+    "maxlat": 47.6074109,
+    "maxlon": -122.3395099
+  },
+  "geometry": [
+    { "lat": 47.6074109, "lon": -122.3396326 },
+    { "lat": 47.6073179, "lon": -122.3395478 },
+    { "lat": 47.6072758, "lon": -122.3395099 },
+    { "lat": 47.6072007, "lon": -122.3396839 },
+    { "lat": 47.6073379, "lon": -122.3398089 },
+    { "lat": 47.6073790, "lon": -122.3397097 },
+    { "lat": 47.6074109, "lon": -122.3396326 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "layer": "2",
+    "parking": "rooftop"
+  }
+},
+{
+  "type": "way",
+  "id": 245265797,
+  "bounds": {
+    "minlat": 47.5996427,
+    "minlon": -122.3269470,
+    "maxlat": 47.5997719,
+    "maxlon": -122.3267123
+  },
+  "geometry": [
+    { "lat": 47.5996445, "lon": -122.3269470 },
+    { "lat": 47.5997719, "lon": -122.3269448 },
+    { "lat": 47.5997701, "lon": -122.3267123 },
+    { "lat": 47.5996427, "lon": -122.3267145 },
+    { "lat": 47.5996445, "lon": -122.3269470 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 245265798,
+  "bounds": {
+    "minlat": 47.6014598,
+    "minlon": -122.3287869,
+    "maxlat": 47.6016268,
+    "maxlon": -122.3278663
+  },
+  "geometry": [
+    { "lat": 47.6016215, "lon": -122.3287869 },
+    { "lat": 47.6016268, "lon": -122.3278676 },
+    { "lat": 47.6015203, "lon": -122.3278663 },
+    { "lat": 47.6015180, "lon": -122.3282650 },
+    { "lat": 47.6014627, "lon": -122.3282643 },
+    { "lat": 47.6014598, "lon": -122.3287849 },
+    { "lat": 47.6016215, "lon": -122.3287869 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 251716488,
+  "bounds": {
+    "minlat": 47.6131923,
+    "minlon": -122.3335411,
+    "maxlat": 47.6138271,
+    "maxlon": -122.3326730
+  },
+  "geometry": [
+    { "lat": 47.6136348, "lon": -122.3335411 },
+    { "lat": 47.6138271, "lon": -122.3330738 },
+    { "lat": 47.6133846, "lon": -122.3326730 },
+    { "lat": 47.6131923, "lon": -122.3331403 },
+    { "lat": 47.6136348, "lon": -122.3335411 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "802",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Pine Street",
+    "amenity": "parking",
+    "brand": "Impark",
+    "brand:wikidata": "Q6006077",
+    "fee": "yes",
+    "name": "Impark",
+    "opening_hours": "24/7",
+    "operator": "Impark",
+    "operator:type": "private",
+    "operator:wikidata": "Q6006077",
+    "parking": "surface",
+    "phone": "+1-206-381-1789",
+    "source": "King County GIS;data.seattle.gov",
+    "website": "https://lots.impark.com/IMP/EN#details=25,201"
+  }
+},
+{
+  "type": "way",
+  "id": 337681588,
+  "bounds": {
+    "minlat": 47.6192627,
+    "minlon": -122.3390399,
+    "maxlat": 47.6196244,
+    "maxlon": -122.3387197
+  },
+  "geometry": [
+    { "lat": 47.6196244, "lon": -122.3390381 },
+    { "lat": 47.6192663, "lon": -122.3390399 },
+    { "lat": 47.6192627, "lon": -122.3387197 },
+    { "lat": 47.6196232, "lon": -122.3387252 },
+    { "lat": 47.6196244, "lon": -122.3390381 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 338073563,
+  "bounds": {
+    "minlat": 47.6073750,
+    "minlon": -122.3289350,
+    "maxlat": 47.6078284,
+    "maxlon": -122.3282590
+  },
+  "geometry": [
+    { "lat": 47.6073750, "lon": -122.3286786 },
+    { "lat": 47.6074454, "lon": -122.3287438 },
+    { "lat": 47.6075848, "lon": -122.3288730 },
+    { "lat": 47.6076517, "lon": -122.3289350 },
+    { "lat": 47.6078284, "lon": -122.3285154 },
+    { "lat": 47.6077653, "lon": -122.3284569 },
+    { "lat": 47.6076284, "lon": -122.3283301 },
+    { "lat": 47.6075517, "lon": -122.3282590 },
+    { "lat": 47.6073750, "lon": -122.3286786 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 338073564,
+  "bounds": {
+    "minlat": 47.6070481,
+    "minlon": -122.3270646,
+    "maxlat": 47.6074379,
+    "maxlon": -122.3264431
+  },
+  "geometry": [
+    { "lat": 47.6072245, "lon": -122.3264431 },
+    { "lat": 47.6070481, "lon": -122.3268713 },
+    { "lat": 47.6072615, "lon": -122.3270646 },
+    { "lat": 47.6074379, "lon": -122.3266365 },
+    { "lat": 47.6072245, "lon": -122.3264431 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "brand": "Impark",
+    "brand:wikidata": "Q6006077",
+    "fee": "yes",
+    "name": "Impark Parking",
+    "operator": "Impark",
+    "operator:type": "private",
+    "operator:wikidata": "Q6006077",
+    "parking": "surface",
+    "website": "https://lots.impark.com/imp#details=25,225"
+  }
+},
+{
+  "type": "way",
+  "id": 339831658,
+  "bounds": {
+    "minlat": 47.6158920,
+    "minlon": -122.3285718,
+    "maxlat": 47.6161759,
+    "maxlon": -122.3283170
+  },
+  "geometry": [
+    { "lat": 47.6161759, "lon": -122.3284833 },
+    { "lat": 47.6158920, "lon": -122.3285718 },
+    { "lat": 47.6159861, "lon": -122.3283170 },
+    { "lat": 47.6161759, "lon": -122.3284833 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 340368680,
+  "bounds": {
+    "minlat": 47.6013860,
+    "minlon": -122.3275402,
+    "maxlat": 47.6015513,
+    "maxlon": -122.3274129
+  },
+  "geometry": [
+    { "lat": 47.6015500, "lon": -122.3275402 },
+    { "lat": 47.6015513, "lon": -122.3274175 },
+    { "lat": 47.6013865, "lon": -122.3274129 },
+    { "lat": 47.6013860, "lon": -122.3275377 },
+    { "lat": 47.6015500, "lon": -122.3275402 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "120",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "5th Avenue South",
+    "amenity": "parking",
+    "capacity": "6",
+    "name": "U-Park System #088X",
+    "operator": "U-Park System",
+    "operator:type": "private",
+    "parking": "surface",
+    "payment:app": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "surface": "paved",
+    "website": "https://www.upark.us"
+  }
+},
+{
+  "type": "way",
+  "id": 342210687,
+  "bounds": {
+    "minlat": 47.6170817,
+    "minlon": -122.3387912,
+    "maxlat": 47.6174227,
+    "maxlon": -122.3384301
+  },
+  "geometry": [
+    { "lat": 47.6171762, "lon": -122.3387912 },
+    { "lat": 47.6174227, "lon": -122.3384665 },
+    { "lat": 47.6172336, "lon": -122.3384301 },
+    { "lat": 47.6170817, "lon": -122.3386278 },
+    { "lat": 47.6171762, "lon": -122.3387912 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 344577689,
+  "bounds": {
+    "minlat": 47.6147285,
+    "minlon": -122.3261417,
+    "maxlat": 47.6148589,
+    "maxlon": -122.3256680
+  },
+  "geometry": [
+    { "lat": 47.6148567, "lon": -122.3261417 },
+    { "lat": 47.6147285, "lon": -122.3261404 },
+    { "lat": 47.6147307, "lon": -122.3256680 },
+    { "lat": 47.6148589, "lon": -122.3256693 },
+    { "lat": 47.6148567, "lon": -122.3261417 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 357030878,
+  "bounds": {
+    "minlat": 47.6004543,
+    "minlon": -122.3272311,
+    "maxlat": 47.6006176,
+    "maxlon": -122.3270728
+  },
+  "geometry": [
+    { "lat": 47.6006176, "lon": -122.3272311 },
+    { "lat": 47.6006176, "lon": -122.3270728 },
+    { "lat": 47.6004543, "lon": -122.3270729 },
+    { "lat": 47.6004564, "lon": -122.3272287 },
+    { "lat": 47.6006176, "lon": -122.3272311 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 357527946,
+  "bounds": {
+    "minlat": 47.6040717,
+    "minlon": -122.3321165,
+    "maxlat": 47.6045210,
+    "maxlon": -122.3314388
+  },
+  "geometry": [
+    { "lat": 47.6043419, "lon": -122.3321165 },
+    { "lat": 47.6045210, "lon": -122.3316863 },
+    { "lat": 47.6042509, "lon": -122.3314388 },
+    { "lat": 47.6040717, "lon": -122.3318690 },
+    { "lat": 47.6043419, "lon": -122.3321165 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "5",
+    "name": "Grand Central Garage",
+    "parking": "multi-storey",
+    "source": "https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=-1685790531",
+    "start_date": "1919"
+  }
+},
+{
+  "type": "way",
+  "id": 357827618,
+  "bounds": {
+    "minlat": 47.6034159,
+    "minlon": -122.3351137,
+    "maxlat": 47.6038990,
+    "maxlon": -122.3345165
+  },
+  "geometry": [
+    { "lat": 47.6036892, "lon": -122.3351137 },
+    { "lat": 47.6036173, "lon": -122.3350478 },
+    { "lat": 47.6034159, "lon": -122.3348633 },
+    { "lat": 47.6034307, "lon": -122.3348278 },
+    { "lat": 47.6035976, "lon": -122.3349807 },
+    { "lat": 47.6036940, "lon": -122.3347532 },
+    { "lat": 47.6037910, "lon": -122.3345165 },
+    { "lat": 47.6038221, "lon": -122.3345451 },
+    { "lat": 47.6038460, "lon": -122.3345669 },
+    { "lat": 47.6038700, "lon": -122.3345889 },
+    { "lat": 47.6038990, "lon": -122.3346156 },
+    { "lat": 47.6038729, "lon": -122.3346782 },
+    { "lat": 47.6038771, "lon": -122.3346820 },
+    { "lat": 47.6037787, "lon": -122.3349182 },
+    { "lat": 47.6037728, "lon": -122.3349129 },
+    { "lat": 47.6036892, "lon": -122.3351137 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "capacity": "289",
+    "fee": "yes",
+    "layer": "-1",
+    "location": "underground",
+    "name": "Norton Parking Garage",
+    "opening_hours": "Mo-Fr 06:30-18:30",
+    "parking": "underground",
+    "start_date": "1958"
+  }
+},
+{
+  "type": "way",
+  "id": 357839032,
+  "bounds": {
+    "minlat": 47.6029091,
+    "minlon": -122.3325314,
+    "maxlat": 47.6032999,
+    "maxlon": -122.3320079
+  },
+  "geometry": [
+    { "lat": 47.6032999, "lon": -122.3322739 },
+    { "lat": 47.6031885, "lon": -122.3325314 },
+    { "lat": 47.6029091, "lon": -122.3322645 },
+    { "lat": 47.6030141, "lon": -122.3320079 },
+    { "lat": 47.6032999, "lon": -122.3322739 }
+  ],
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "213",
+    "addr:postcode": "98104",
+    "addr:state": "WA",
+    "addr:street": "Cherry Street",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "7",
+    "name": "Cherry Street Garage",
+    "parking": "multi-storey",
+    "source": "https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=-982020016;King County GIS;data.seattle.gov",
+    "start_date": "1898",
+    "wikidata": "Q5594850",
+    "wikipedia": "en:Grand Opera House (Seattle)"
+  }
+},
+{
+  "type": "way",
+  "id": 358232879,
+  "bounds": {
+    "minlat": 47.6075274,
+    "minlon": -122.3326909,
+    "maxlat": 47.6078535,
+    "maxlon": -122.3321319
+  },
+  "geometry": [
+    { "lat": 47.6076770, "lon": -122.3326909 },
+    { "lat": 47.6077571, "lon": -122.3324999 },
+    { "lat": 47.6078535, "lon": -122.3322699 },
+    { "lat": 47.6077037, "lon": -122.3321319 },
+    { "lat": 47.6075954, "lon": -122.3323899 },
+    { "lat": 47.6075274, "lon": -122.3325509 },
+    { "lat": 47.6076770, "lon": -122.3326909 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "4",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "way",
+  "id": 358272087,
+  "bounds": {
+    "minlat": 47.6121070,
+    "minlon": -122.3423076,
+    "maxlat": 47.6124441,
+    "maxlon": -122.3418254
+  },
+  "geometry": [
+    { "lat": 47.6124441, "lon": -122.3420170 },
+    { "lat": 47.6123312, "lon": -122.3418254 },
+    { "lat": 47.6121070, "lon": -122.3421160 },
+    { "lat": 47.6122198, "lon": -122.3423076 },
+    { "lat": 47.6124441, "lon": -122.3420170 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "name": "Trust Parking",
+    "name:en": "Trust Parking",
+    "parking": "multi-storey",
+    "source": "https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=94012696",
+    "start_date": "1924"
+  }
+},
+{
+  "type": "way",
+  "id": 358965505,
+  "bounds": {
+    "minlat": 47.6045224,
+    "minlon": -122.3324572,
+    "maxlat": 47.6049580,
+    "maxlon": -122.3318271
+  },
+  "geometry": [
+    { "lat": 47.6049580, "lon": -122.3320757 },
+    { "lat": 47.6046896, "lon": -122.3318271 },
+    { "lat": 47.6045224, "lon": -122.3322134 },
+    { "lat": 47.6047974, "lon": -122.3324572 },
+    { "lat": 47.6048515, "lon": -122.3323287 },
+    { "lat": 47.6049038, "lon": -122.3322045 },
+    { "lat": 47.6049580, "lon": -122.3320757 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "3",
+    "operator": "Campbell Building Garage",
+    "start_date": "1923"
+  }
+},
+{
+  "type": "way",
+  "id": 359656574,
+  "bounds": {
+    "minlat": 47.6170827,
+    "minlon": -122.3321441,
+    "maxlat": 47.6174774,
+    "maxlon": -122.3315752
+  },
+  "geometry": [
+    { "lat": 47.6173322, "lon": -122.3315752 },
+    { "lat": 47.6174774, "lon": -122.3318249 },
+    { "lat": 47.6173632, "lon": -122.3319705 },
+    { "lat": 47.6172279, "lon": -122.3321441 },
+    { "lat": 47.6170827, "lon": -122.3318945 },
+    { "lat": 47.6173322, "lon": -122.3315752 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1121",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Stewart Street",
+    "amenity": "parking",
+    "fee": "yes",
+    "old_name": "Daola",
+    "parking": "surface",
+    "source": "King County GIS;data.seattle.gov"
+  }
+},
+{
+  "type": "way",
+  "id": 359942514,
+  "bounds": {
+    "minlat": 47.6135410,
+    "minlon": -122.3409253,
+    "maxlat": 47.6139761,
+    "maxlon": -122.3402763
+  },
+  "geometry": [
+    { "lat": 47.6139761, "lon": -122.3406364 },
+    { "lat": 47.6137637, "lon": -122.3402763 },
+    { "lat": 47.6137094, "lon": -122.3403467 },
+    { "lat": 47.6135950, "lon": -122.3404952 },
+    { "lat": 47.6135410, "lon": -122.3405652 },
+    { "lat": 47.6137535, "lon": -122.3409253 },
+    { "lat": 47.6139761, "lon": -122.3406364 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "2020",
+    "addr:postcode": "98121",
+    "addr:state": "WA",
+    "addr:street": "4th Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "5",
+    "fee": "yes",
+    "name": "Warwick Hotel Parking",
+    "parking": "multi-storey",
+    "phone": "+1-206-443-4300",
+    "source": "King County GIS;data.seattle.gov;https://www.frommers.com/destinations/seattle/hotels/warwick-seattle-hotel",
+    "start_date": "1981",
+    "website": "https://www.warwickhotels.com/warwick-seattle/services-and-facilities/transportation-driving-directions-and-parking"
+  }
+},
+{
+  "type": "way",
+  "id": 360949780,
+  "bounds": {
+    "minlat": 47.6111446,
+    "minlon": -122.3418246,
+    "maxlat": 47.6114454,
+    "maxlon": -122.3414135
+  },
+  "geometry": [
+    { "lat": 47.6114454, "lon": -122.3415405 },
+    { "lat": 47.6113669, "lon": -122.3414135 },
+    { "lat": 47.6111446, "lon": -122.3417017 },
+    { "lat": 47.6112193, "lon": -122.3418246 },
+    { "lat": 47.6114454, "lon": -122.3415405 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 360949784,
+  "bounds": {
+    "minlat": 47.6115423,
+    "minlon": -122.3433302,
+    "maxlat": 47.6118698,
+    "maxlon": -122.3428785
+  },
+  "geometry": [
+    { "lat": 47.6118698, "lon": -122.3430351 },
+    { "lat": 47.6117766, "lon": -122.3428785 },
+    { "lat": 47.6115423, "lon": -122.3431716 },
+    { "lat": 47.6116374, "lon": -122.3433302 },
+    { "lat": 47.6118698, "lon": -122.3430351 }
+  ],
+  "tags": {
+    "access": "customers",
+    "addr:city": "Seattle",
+    "addr:housenumber": "2018",
+    "addr:postcode": "98121",
+    "addr:state": "WA",
+    "addr:street": "1st Avenue",
+    "amenity": "parking",
+    "capacity": "26",
+    "name": "U-Park System #044",
+    "opening_hours": "24/7",
+    "operator": "U-Park System",
+    "operator:type": "private",
+    "parking": "surface",
+    "payment:app": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+1-206-284-9797",
+    "surface": "paved",
+    "website": "http://www.upark.us/"
+  }
+},
+{
+  "type": "way",
+  "id": 363046831,
+  "bounds": {
+    "minlat": 47.6113779,
+    "minlon": -122.3357095,
+    "maxlat": 47.6118781,
+    "maxlon": -122.3349886
+  },
+  "geometry": [
+    { "lat": 47.6117010, "lon": -122.3357095 },
+    { "lat": 47.6118781, "lon": -122.3352914 },
+    { "lat": 47.6115553, "lon": -122.3349886 },
+    { "lat": 47.6113779, "lon": -122.3354153 },
+    { "lat": 47.6117010, "lon": -122.3357095 }
+  ],
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "6th Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "4",
+    "height": "23.5",
+    "name": "Decatur Building",
+    "parking": "multi-storey",
+    "source": "https://pcad.lib.washington.edu/building/5413/",
+    "start_date": "1922"
+  }
+},
+{
+  "type": "way",
+  "id": 365612087,
+  "bounds": {
+    "minlat": 47.6111507,
+    "minlon": -122.3284812,
+    "maxlat": 47.6116357,
+    "maxlon": -122.3277667
+  },
+  "geometry": [
+    { "lat": 47.6114603, "lon": -122.3284812 },
+    { "lat": 47.6116357, "lon": -122.3280589 },
+    { "lat": 47.6113296, "lon": -122.3277667 },
+    { "lat": 47.6111507, "lon": -122.3281972 },
+    { "lat": 47.6114603, "lon": -122.3284812 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 365612093,
+  "bounds": {
+    "minlat": 47.6114776,
+    "minlon": -122.3285862,
+    "maxlat": 47.6117217,
+    "maxlon": -122.3280887
+  },
+  "geometry": [
+    { "lat": 47.6116059, "lon": -122.3285862 },
+    { "lat": 47.6116679, "lon": -122.3284360 },
+    { "lat": 47.6116263, "lon": -122.3283931 },
+    { "lat": 47.6117217, "lon": -122.3281631 },
+    { "lat": 47.6116389, "lon": -122.3280887 },
+    { "lat": 47.6114776, "lon": -122.3284709 },
+    { "lat": 47.6116059, "lon": -122.3285862 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 366902288,
+  "bounds": {
+    "minlat": 47.6165652,
+    "minlon": -122.3264825,
+    "maxlat": 47.6166972,
+    "maxlon": -122.3262387
+  },
+  "geometry": [
+    { "lat": 47.6166969, "lon": -122.3264024 },
+    { "lat": 47.6166972, "lon": -122.3262422 },
+    { "lat": 47.6165661, "lon": -122.3262387 },
+    { "lat": 47.6165652, "lon": -122.3264825 },
+    { "lat": 47.6165886, "lon": -122.3264821 },
+    { "lat": 47.6165887, "lon": -122.3264011 },
+    { "lat": 47.6166969, "lon": -122.3264024 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 366902291,
+  "bounds": {
+    "minlat": 47.6167352,
+    "minlon": -122.3263483,
+    "maxlat": 47.6169493,
+    "maxlon": -122.3262377
+  },
+  "geometry": [
+    { "lat": 47.6169493, "lon": -122.3262426 },
+    { "lat": 47.6169344, "lon": -122.3263301 },
+    { "lat": 47.6169266, "lon": -122.3263483 },
+    { "lat": 47.6169051, "lon": -122.3263301 },
+    { "lat": 47.6168807, "lon": -122.3263160 },
+    { "lat": 47.6168589, "lon": -122.3263063 },
+    { "lat": 47.6168348, "lon": -122.3262987 },
+    { "lat": 47.6167352, "lon": -122.3262970 },
+    { "lat": 47.6167352, "lon": -122.3262377 },
+    { "lat": 47.6169493, "lon": -122.3262426 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 366902647,
+  "bounds": {
+    "minlat": 47.6162832,
+    "minlon": -122.3271541,
+    "maxlat": 47.6164389,
+    "maxlon": -122.3269435
+  },
+  "geometry": [
+    { "lat": 47.6164389, "lon": -122.3271541 },
+    { "lat": 47.6164383, "lon": -122.3269444 },
+    { "lat": 47.6162832, "lon": -122.3269435 },
+    { "lat": 47.6162844, "lon": -122.3271532 },
+    { "lat": 47.6164389, "lon": -122.3271541 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 384046047,
+  "bounds": {
+    "minlat": 47.6095155,
+    "minlon": -122.3260338,
+    "maxlat": 47.6097046,
+    "maxlon": -122.3256790
+  },
+  "geometry": [
+    { "lat": 47.6095155, "lon": -122.3260338 },
+    { "lat": 47.6096521, "lon": -122.3257003 },
+    { "lat": 47.6097046, "lon": -122.3256790 },
+    { "lat": 47.6095650, "lon": -122.3260215 },
+    { "lat": 47.6095155, "lon": -122.3260338 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 389303960,
+  "bounds": {
+    "minlat": 47.6002855,
+    "minlon": -122.3306173,
+    "maxlat": 47.6004555,
+    "maxlon": -122.3304141
+  },
+  "geometry": [
+    { "lat": 47.6004546, "lon": -122.3306173 },
+    { "lat": 47.6004555, "lon": -122.3304181 },
+    { "lat": 47.6002859, "lon": -122.3304141 },
+    { "lat": 47.6002855, "lon": -122.3304691 },
+    { "lat": 47.6003019, "lon": -122.3304835 },
+    { "lat": 47.6004443, "lon": -122.3306082 },
+    { "lat": 47.6004546, "lon": -122.3306173 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 396819724,
+  "bounds": {
+    "minlat": 47.6082281,
+    "minlon": -122.3282681,
+    "maxlat": 47.6086686,
+    "maxlon": -122.3275671
+  },
+  "geometry": [
+    { "lat": 47.6082481, "lon": -122.3281241 },
+    { "lat": 47.6083632, "lon": -122.3282280 },
+    { "lat": 47.6084077, "lon": -122.3282681 },
+    { "lat": 47.6084263, "lon": -122.3282227 },
+    { "lat": 47.6084642, "lon": -122.3282570 },
+    { "lat": 47.6085241, "lon": -122.3281111 },
+    { "lat": 47.6085730, "lon": -122.3279921 },
+    { "lat": 47.6085691, "lon": -122.3279879 },
+    { "lat": 47.6085715, "lon": -122.3279631 },
+    { "lat": 47.6085865, "lon": -122.3279286 },
+    { "lat": 47.6086006, "lon": -122.3279092 },
+    { "lat": 47.6086068, "lon": -122.3279156 },
+    { "lat": 47.6086571, "lon": -122.3277932 },
+    { "lat": 47.6086686, "lon": -122.3277651 },
+    { "lat": 47.6086039, "lon": -122.3277104 },
+    { "lat": 47.6084991, "lon": -122.3276120 },
+    { "lat": 47.6084493, "lon": -122.3275671 },
+    { "lat": 47.6082281, "lon": -122.3281060 },
+    { "lat": 47.6082481, "lon": -122.3281241 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "building": "yes",
+    "building:levels": "2",
+    "parking": "multi-storey"
+  }
+},
+{
+  "type": "way",
+  "id": 400068343,
+  "bounds": {
+    "minlat": 47.5994022,
+    "minlon": -122.3298725,
+    "maxlat": 47.5996061,
+    "maxlon": -122.3296213
+  },
+  "geometry": [
+    { "lat": 47.5996051, "lon": -122.3298357 },
+    { "lat": 47.5996049, "lon": -122.3296518 },
+    { "lat": 47.5995799, "lon": -122.3296472 },
+    { "lat": 47.5994790, "lon": -122.3296247 },
+    { "lat": 47.5994347, "lon": -122.3296213 },
+    { "lat": 47.5994022, "lon": -122.3296535 },
+    { "lat": 47.5994325, "lon": -122.3296890 },
+    { "lat": 47.5994217, "lon": -122.3297151 },
+    { "lat": 47.5996061, "lon": -122.3298725 },
+    { "lat": 47.5996051, "lon": -122.3298357 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 440706338,
+  "bounds": {
+    "minlat": 47.6198159,
+    "minlon": -122.3448281,
+    "maxlat": 47.6203219,
+    "maxlon": -122.3445946
+  },
+  "geometry": [
+    { "lat": 47.6198175, "lon": -122.3448270 },
+    { "lat": 47.6198159, "lon": -122.3445981 },
+    { "lat": 47.6201032, "lon": -122.3445946 },
+    { "lat": 47.6201043, "lon": -122.3447402 },
+    { "lat": 47.6203204, "lon": -122.3447429 },
+    { "lat": 47.6203219, "lon": -122.3448281 },
+    { "lat": 47.6198175, "lon": -122.3448270 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 440706554,
+  "bounds": {
+    "minlat": 47.6204822,
+    "minlon": -122.3448261,
+    "maxlat": 47.6206309,
+    "maxlon": -122.3443881
+  },
+  "geometry": [
+    { "lat": 47.6206309, "lon": -122.3443885 },
+    { "lat": 47.6206302, "lon": -122.3448261 },
+    { "lat": 47.6204822, "lon": -122.3448256 },
+    { "lat": 47.6204829, "lon": -122.3443881 },
+    { "lat": 47.6206309, "lon": -122.3443885 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 440706555,
+  "bounds": {
+    "minlat": 47.6198259,
+    "minlon": -122.3444544,
+    "maxlat": 47.6204624,
+    "maxlon": -122.3443914
+  },
+  "geometry": [
+    { "lat": 47.6204624, "lon": -122.3444493 },
+    { "lat": 47.6204459, "lon": -122.3443914 },
+    { "lat": 47.6198259, "lon": -122.3443924 },
+    { "lat": 47.6198492, "lon": -122.3444544 },
+    { "lat": 47.6204624, "lon": -122.3444493 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 440707239,
+  "bounds": {
+    "minlat": 47.6197721,
+    "minlon": -122.3441226,
+    "maxlat": 47.6202955,
+    "maxlon": -122.3440423
+  },
+  "geometry": [
+    { "lat": 47.6197728, "lon": -122.3441226 },
+    { "lat": 47.6202955, "lon": -122.3441144 },
+    { "lat": 47.6202948, "lon": -122.3440423 },
+    { "lat": 47.6197721, "lon": -122.3440484 },
+    { "lat": 47.6197728, "lon": -122.3441226 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 443482429,
+  "bounds": {
+    "minlat": 47.6204631,
+    "minlon": -122.3409544,
+    "maxlat": 47.6205466,
+    "maxlon": -122.3404730
+  },
+  "geometry": [
+    { "lat": 47.6204636, "lon": -122.3409536 },
+    { "lat": 47.6204631, "lon": -122.3404730 },
+    { "lat": 47.6205453, "lon": -122.3404761 },
+    { "lat": 47.6205466, "lon": -122.3409544 },
+    { "lat": 47.6204636, "lon": -122.3409536 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 443635505,
+  "bounds": {
+    "minlat": 47.6198116,
+    "minlon": -122.3430197,
+    "maxlat": 47.6199780,
+    "maxlon": -122.3429455
+  },
+  "geometry": [
+    { "lat": 47.6199776, "lon": -122.3429455 },
+    { "lat": 47.6198116, "lon": -122.3429455 },
+    { "lat": 47.6198124, "lon": -122.3430197 },
+    { "lat": 47.6199780, "lon": -122.3430179 },
+    { "lat": 47.6199776, "lon": -122.3429455 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 447929122,
+  "bounds": {
+    "minlat": 47.6188781,
+    "minlon": -122.3369563,
+    "maxlat": 47.6189287,
+    "maxlon": -122.3368383
+  },
+  "geometry": [
+    { "lat": 47.6189287, "lon": -122.3369563 },
+    { "lat": 47.6189287, "lon": -122.3368389 },
+    { "lat": 47.6188781, "lon": -122.3368383 },
+    { "lat": 47.6188781, "lon": -122.3369563 },
+    { "lat": 47.6189287, "lon": -122.3369563 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 447929123,
+  "bounds": {
+    "minlat": 47.6186363,
+    "minlon": -122.3370448,
+    "maxlat": 47.6186847,
+    "maxlon": -122.3367933
+  },
+  "geometry": [
+    { "lat": 47.6186847, "lon": -122.3370441 },
+    { "lat": 47.6186842, "lon": -122.3367933 },
+    { "lat": 47.6186363, "lon": -122.3367933 },
+    { "lat": 47.6186367, "lon": -122.3370448 },
+    { "lat": 47.6186847, "lon": -122.3370441 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 447929124,
+  "bounds": {
+    "minlat": 47.6187317,
+    "minlon": -122.3370481,
+    "maxlat": 47.6187656,
+    "maxlon": -122.3369576
+  },
+  "geometry": [
+    { "lat": 47.6187656, "lon": -122.3370481 },
+    { "lat": 47.6187656, "lon": -122.3369576 },
+    { "lat": 47.6187317, "lon": -122.3369576 },
+    { "lat": 47.6187317, "lon": -122.3370481 },
+    { "lat": 47.6187656, "lon": -122.3370481 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 448225984,
+  "bounds": {
+    "minlat": 47.5986352,
+    "minlon": -122.3269978,
+    "maxlat": 47.5990700,
+    "maxlon": -122.3265253
+  },
+  "geometry": [
+    { "lat": 47.5990700, "lon": -122.3269889 },
+    { "lat": 47.5990359, "lon": -122.3269296 },
+    { "lat": 47.5989190, "lon": -122.3269314 },
+    { "lat": 47.5988558, "lon": -122.3267863 },
+    { "lat": 47.5988546, "lon": -122.3265262 },
+    { "lat": 47.5986475, "lon": -122.3265253 },
+    { "lat": 47.5986352, "lon": -122.3265785 },
+    { "lat": 47.5986400, "lon": -122.3269358 },
+    { "lat": 47.5986577, "lon": -122.3269978 },
+    { "lat": 47.5990700, "lon": -122.3269889 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 458770768,
+  "bounds": {
+    "minlat": 47.6185920,
+    "minlon": -122.3303096,
+    "maxlat": 47.6190414,
+    "maxlon": -122.3298128
+  },
+  "geometry": [
+    { "lat": 47.6187309, "lon": -122.3300177 },
+    { "lat": 47.6187317, "lon": -122.3298157 },
+    { "lat": 47.6190414, "lon": -122.3298128 },
+    { "lat": 47.6186593, "lon": -122.3303074 },
+    { "lat": 47.6185937, "lon": -122.3303096 },
+    { "lat": 47.6185920, "lon": -122.3298443 },
+    { "lat": 47.6186559, "lon": -122.3298445 },
+    { "lat": 47.6186569, "lon": -122.3300203 },
+    { "lat": 47.6187309, "lon": -122.3300177 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 458772077,
+  "bounds": {
+    "minlat": 47.6194743,
+    "minlon": -122.3277379,
+    "maxlat": 47.6195267,
+    "maxlon": -122.3273705
+  },
+  "geometry": [
+    { "lat": 47.6194743, "lon": -122.3277379 },
+    { "lat": 47.6195250, "lon": -122.3277364 },
+    { "lat": 47.6195267, "lon": -122.3273705 },
+    { "lat": 47.6194761, "lon": -122.3273715 },
+    { "lat": 47.6194743, "lon": -122.3277379 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 458772078,
+  "bounds": {
+    "minlat": 47.6188137,
+    "minlon": -122.3274783,
+    "maxlat": 47.6192954,
+    "maxlon": -122.3273395
+  },
+  "geometry": [
+    { "lat": 47.6192948, "lon": -122.3274654 },
+    { "lat": 47.6192954, "lon": -122.3273415 },
+    { "lat": 47.6188154, "lon": -122.3273395 },
+    { "lat": 47.6188137, "lon": -122.3274783 },
+    { "lat": 47.6188601, "lon": -122.3274780 },
+    { "lat": 47.6188610, "lon": -122.3274358 },
+    { "lat": 47.6191892, "lon": -122.3274371 },
+    { "lat": 47.6191892, "lon": -122.3274654 },
+    { "lat": 47.6192948, "lon": -122.3274654 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 458774731,
+  "bounds": {
+    "minlat": 47.6199348,
+    "minlon": -122.3273388,
+    "maxlat": 47.6201137,
+    "maxlon": -122.3268760
+  },
+  "geometry": [
+    { "lat": 47.6201125, "lon": -122.3273370 },
+    { "lat": 47.6201137, "lon": -122.3268760 },
+    { "lat": 47.6199372, "lon": -122.3268769 },
+    { "lat": 47.6199348, "lon": -122.3273388 },
+    { "lat": 47.6201125, "lon": -122.3273370 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 489208131,
+  "bounds": {
+    "minlat": 47.6078989,
+    "minlon": -122.3291350,
+    "maxlat": 47.6082433,
+    "maxlon": -122.3286857
+  },
+  "geometry": [
+    { "lat": 47.6082433, "lon": -122.3289278 },
+    { "lat": 47.6079884, "lon": -122.3286857 },
+    { "lat": 47.6078989, "lon": -122.3288929 },
+    { "lat": 47.6081538, "lon": -122.3291350 },
+    { "lat": 47.6082433, "lon": -122.3289278 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 520649948,
+  "bounds": {
+    "minlat": 47.6167091,
+    "minlon": -122.3343350,
+    "maxlat": 47.6175008,
+    "maxlon": -122.3329485
+  },
+  "geometry": [
+    { "lat": 47.6167091, "lon": -122.3332685 },
+    { "lat": 47.6173396, "lon": -122.3343350 },
+    { "lat": 47.6175008, "lon": -122.3341272 },
+    { "lat": 47.6173555, "lon": -122.3338794 },
+    { "lat": 47.6174424, "lon": -122.3337702 },
+    { "lat": 47.6169561, "lon": -122.3329485 },
+    { "lat": 47.6167091, "lon": -122.3332685 }
+  ],
+  "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 520654958,
+  "bounds": {
+    "minlat": 47.6146364,
+    "minlon": -122.3342288,
+    "maxlat": 47.6151994,
+    "maxlon": -122.3333636
+  },
+  "geometry": [
+    { "lat": 47.6146364, "lon": -122.3336438 },
+    { "lat": 47.6148491, "lon": -122.3333636 },
+    { "lat": 47.6151994, "lon": -122.3339486 },
+    { "lat": 47.6149867, "lon": -122.3342288 },
+    { "lat": 47.6146364, "lon": -122.3336438 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "824",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Howell Street",
+    "amenity": "parking",
+    "capacity": "55",
+    "capacity:disabled": "3",
+    "fee": "yes",
+    "name": "U-Park System #051",
+    "opening_hours": "24/7",
+    "operator": "U-Park System",
+    "operator:type": "private",
+    "parking": "surface",
+    "payment:app": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+1-206-284-9797",
+    "surface": "asphalt",
+    "website": "https://www.upark.us/"
+  }
+},
+{
+  "type": "way",
+  "id": 521989715,
+  "bounds": {
+    "minlat": 47.6044358,
+    "minlon": -122.3264215,
+    "maxlat": 47.6051696,
+    "maxlon": -122.3252000
+  },
+  "geometry": [
+    { "lat": 47.6049673, "lon": -122.3252000 },
+    { "lat": 47.6051696, "lon": -122.3253863 },
+    { "lat": 47.6047362, "lon": -122.3264215 },
+    { "lat": 47.6044358, "lon": -122.3261448 },
+    { "lat": 47.6046821, "lon": -122.3255564 },
+    { "lat": 47.6047334, "lon": -122.3256037 },
+    { "lat": 47.6047631, "lon": -122.3255325 },
+    { "lat": 47.6048100, "lon": -122.3255757 },
+    { "lat": 47.6049673, "lon": -122.3252000 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 543601903,
+  "bounds": {
+    "minlat": 47.6111506,
+    "minlon": -122.3297205,
+    "maxlat": 47.6114028,
+    "maxlon": -122.3292904
+  },
+  "geometry": [
+    { "lat": 47.6114028, "lon": -122.3293985 },
+    { "lat": 47.6112677, "lon": -122.3297205 },
+    { "lat": 47.6111506, "lon": -122.3296124 },
+    { "lat": 47.6112857, "lon": -122.3292904 },
+    { "lat": 47.6114028, "lon": -122.3293985 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 549073892,
+  "bounds": {
+    "minlat": 47.6076165,
+    "minlon": -122.3416746,
+    "maxlat": 47.6082168,
+    "maxlon": -122.3407956
+  },
+  "geometry": [
+    { "lat": 47.6082168, "lon": -122.3411775 },
+    { "lat": 47.6078171, "lon": -122.3407956 },
+    { "lat": 47.6076165, "lon": -122.3412679 },
+    { "lat": 47.6076537, "lon": -122.3413024 },
+    { "lat": 47.6079910, "lon": -122.3416152 },
+    { "lat": 47.6079850, "lon": -122.3416314 },
+    { "lat": 47.6080302, "lon": -122.3416746 },
+    { "lat": 47.6080342, "lon": -122.3416645 },
+    { "lat": 47.6082017, "lon": -122.3412633 },
+    { "lat": 47.6081865, "lon": -122.3412495 },
+    { "lat": 47.6082168, "lon": -122.3411775 }
+  ],
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:housenumber": "1422",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "Alaskan Way",
+    "amenity": "parking",
+    "building": "parking",
+    "building:levels": "4",
+    "fee": "yes",
+    "level": "-1;-2;-3;-4",
+    "name": "Republic Parking",
+    "operator": "Republic Parking",
+    "operator:type": "private",
+    "operator:wikidata": "Q7314409",
+    "parking": "multi-storey",
+    "source": "https://pcad.lib.washington.edu/building/14328/",
+    "start_date": "1982"
+  }
+},
+{
+  "type": "way",
+  "id": 606806857,
+  "bounds": {
+    "minlat": 47.6189466,
+    "minlon": -122.3417433,
+    "maxlat": 47.6192814,
+    "maxlon": -122.3414685
+  },
+  "geometry": [
+    { "lat": 47.6189478, "lon": -122.3417433 },
+    { "lat": 47.6189466, "lon": -122.3414716 },
+    { "lat": 47.6192802, "lon": -122.3414685 },
+    { "lat": 47.6192814, "lon": -122.3417401 },
+    { "lat": 47.6189478, "lon": -122.3417433 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 608444241,
+  "bounds": {
+    "minlat": 47.5989222,
+    "minlon": -122.3379012,
+    "maxlat": 47.5989737,
+    "maxlon": -122.3375366
+  },
+  "geometry": [
+    { "lat": 47.5989725, "lon": -122.3379012 },
+    { "lat": 47.5989222, "lon": -122.3379009 },
+    { "lat": 47.5989234, "lon": -122.3375366 },
+    { "lat": 47.5989737, "lon": -122.3375369 },
+    { "lat": 47.5989725, "lon": -122.3379012 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 671383899,
+  "bounds": {
+    "minlat": 47.6177352,
+    "minlon": -122.3442339,
+    "maxlat": 47.6182812,
+    "maxlon": -122.3436988
+  },
+  "geometry": [
+    { "lat": 47.6180525, "lon": -122.3442339 },
+    { "lat": 47.6177352, "lon": -122.3436988 },
+    { "lat": 47.6181547, "lon": -122.3437068 },
+    { "lat": 47.6182812, "lon": -122.3439361 },
+    { "lat": 47.6180525, "lon": -122.3442339 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 712374566,
+  "bounds": {
+    "minlat": 47.6133348,
+    "minlon": -122.3280148,
+    "maxlat": 47.6135400,
+    "maxlon": -122.3275912
+  },
+  "geometry": [
+    { "lat": 47.6135400, "lon": -122.3276348 },
+    { "lat": 47.6134956, "lon": -122.3275912 },
+    { "lat": 47.6133348, "lon": -122.3279757 },
+    { "lat": 47.6133757, "lon": -122.3280148 },
+    { "lat": 47.6135400, "lon": -122.3276348 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 712389572,
+  "bounds": {
+    "minlat": 47.6134763,
+    "minlon": -122.3273607,
+    "maxlat": 47.6136073,
+    "maxlon": -122.3269639
+  },
+  "geometry": [
+    { "lat": 47.6136073, "lon": -122.3269639 },
+    { "lat": 47.6134763, "lon": -122.3269657 },
+    { "lat": 47.6134780, "lon": -122.3272511 },
+    { "lat": 47.6136067, "lon": -122.3273607 },
+    { "lat": 47.6136073, "lon": -122.3269639 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 721321078,
+  "bounds": {
+    "minlat": 47.6175711,
+    "minlon": -122.3348859,
+    "maxlat": 47.6178520,
+    "maxlon": -122.3344822
+  },
+  "geometry": [
+    { "lat": 47.6176779, "lon": -122.3348859 },
+    { "lat": 47.6178520, "lon": -122.3346621 },
+    { "lat": 47.6177486, "lon": -122.3344822 },
+    { "lat": 47.6175711, "lon": -122.3347083 },
+    { "lat": 47.6176779, "lon": -122.3348859 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 723047400,
+  "bounds": {
+    "minlat": 47.6133313,
+    "minlon": -122.3284804,
+    "maxlat": 47.6135831,
+    "maxlon": -122.3281270
+  },
+  "geometry": [
+    { "lat": 47.6135831, "lon": -122.3282846 },
+    { "lat": 47.6134073, "lon": -122.3281270 },
+    { "lat": 47.6133313, "lon": -122.3283221 },
+    { "lat": 47.6135094, "lon": -122.3284804 },
+    { "lat": 47.6135831, "lon": -122.3282846 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 833398328,
+  "bounds": {
+    "minlat": 47.6197685,
+    "minlon": -122.3273341,
+    "maxlat": 47.6199253,
+    "maxlon": -122.3267278
+  },
+  "geometry": [
+    { "lat": 47.6199201, "lon": -122.3267278 },
+    { "lat": 47.6198597, "lon": -122.3267309 },
+    { "lat": 47.6197707, "lon": -122.3267355 },
+    { "lat": 47.6197685, "lon": -122.3273341 },
+    { "lat": 47.6199253, "lon": -122.3273319 },
+    { "lat": 47.6199201, "lon": -122.3267278 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 859960532,
+  "bounds": {
+    "minlat": 47.5997067,
+    "minlon": -122.3348076,
+    "maxlat": 47.5998452,
+    "maxlon": -122.3343557
+  },
+  "geometry": [
+    { "lat": 47.5998452, "lon": -122.3348059 },
+    { "lat": 47.5997094, "lon": -122.3348076 },
+    { "lat": 47.5997067, "lon": -122.3343574 },
+    { "lat": 47.5998425, "lon": -122.3343557 },
+    { "lat": 47.5998452, "lon": -122.3348059 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "brand": "Diamond Parking",
+    "brand:wikidata": "Q5270887",
+    "fee": "yes",
+    "name": "Diamond Parking",
+    "operator": "Diamond Parking",
+    "operator:type": "private",
+    "operator:wikidata": "Q5270887",
+    "parking": "surface",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 921809839,
+  "bounds": {
+    "minlat": 47.6090239,
+    "minlon": -122.3334767,
+    "maxlat": 47.6094365,
+    "maxlon": -122.3328457
+  },
+  "geometry": [
+    { "lat": 47.6094365, "lon": -122.3330670 },
+    { "lat": 47.6092713, "lon": -122.3334767 },
+    { "lat": 47.6092035, "lon": -122.3334158 },
+    { "lat": 47.6090480, "lon": -122.3332747 },
+    { "lat": 47.6090239, "lon": -122.3332528 },
+    { "lat": 47.6090642, "lon": -122.3331560 },
+    { "lat": 47.6091919, "lon": -122.3328457 },
+    { "lat": 47.6092160, "lon": -122.3328675 },
+    { "lat": 47.6093715, "lon": -122.3330087 },
+    { "lat": 47.6093880, "lon": -122.3330230 },
+    { "lat": 47.6094365, "lon": -122.3330670 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "layer": "-1",
+    "name": "6th Avenue Garage - Hilton Seattle Parking",
+    "parking": "underground"
+  }
+},
+{
+  "type": "way",
+  "id": 968036407,
+  "bounds": {
+    "minlat": 47.6176838,
+    "minlon": -122.3331073,
+    "maxlat": 47.6178617,
+    "maxlon": -122.3328407
+  },
+  "geometry": [
+    { "lat": 47.6178617, "lon": -122.3330148 },
+    { "lat": 47.6177579, "lon": -122.3328407 },
+    { "lat": 47.6176838, "lon": -122.3329325 },
+    { "lat": 47.6177894, "lon": -122.3331073 },
+    { "lat": 47.6178617, "lon": -122.3330148 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1123103926,
+  "bounds": {
+    "minlat": 47.6119739,
+    "minlon": -122.3402509,
+    "maxlat": 47.6126604,
+    "maxlon": -122.3392837
+  },
+  "geometry": [
+    { "lat": 47.6126604, "lon": -122.3396335 },
+    { "lat": 47.6124578, "lon": -122.3392837 },
+    { "lat": 47.6119739, "lon": -122.3399081 },
+    { "lat": 47.6121511, "lon": -122.3402044 },
+    { "lat": 47.6121789, "lon": -122.3402509 },
+    { "lat": 47.6126604, "lon": -122.3396335 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "building": "yes",
+    "parking": "multi-storey",
+    "source": "https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=1115791887",
+    "start_date": "1961"
+  }
+},
+{
+  "type": "way",
+  "id": 1123153873,
+  "bounds": {
+    "minlat": 47.6141378,
+    "minlon": -122.3370340,
+    "maxlat": 47.6145026,
+    "maxlon": -122.3365176
+  },
+  "geometry": [
+    { "lat": 47.6145026, "lon": -122.3367030 },
+    { "lat": 47.6144947, "lon": -122.3367137 },
+    { "lat": 47.6142614, "lon": -122.3370182 },
+    { "lat": 47.6142490, "lon": -122.3370340 },
+    { "lat": 47.6141378, "lon": -122.3368452 },
+    { "lat": 47.6143916, "lon": -122.3365176 },
+    { "lat": 47.6145026, "lon": -122.3367030 }
+  ],
+  "tags": {
+    "access": "yes",
+    "addr:city": "Seattle",
+    "addr:housenumber": "1907",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
+    "addr:street": "7th Avenue",
+    "amenity": "parking",
+    "building": "yes",
+    "fee": "yes",
+    "parking": "multi-storey",
+    "source": "King County GIS;data.seattle.gov;https://web.seattle.gov/DPD/HistoricalSite/QueryResult.aspx?ID=1153012326",
+    "start_date": "1948"
+  }
+},
+{
+  "type": "way",
+  "id": 1156843246,
+  "bounds": {
+    "minlat": 47.6043325,
+    "minlon": -122.3285034,
+    "maxlat": 47.6052195,
+    "maxlon": -122.3272071
+  },
+  "geometry": [
+    { "lat": 47.6048756, "lon": -122.3285034 },
+    { "lat": 47.6046128, "lon": -122.3282831 },
+    { "lat": 47.6043325, "lon": -122.3280479 },
+    { "lat": 47.6046748, "lon": -122.3272071 },
+    { "lat": 47.6049462, "lon": -122.3274397 },
+    { "lat": 47.6052195, "lon": -122.3276740 },
+    { "lat": 47.6048756, "lon": -122.3285034 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1156843248,
+  "bounds": {
+    "minlat": 47.6050352,
+    "minlon": -122.3291412,
+    "maxlat": 47.6058644,
+    "maxlon": -122.3279957
+  },
+  "geometry": [
+    { "lat": 47.6055688, "lon": -122.3291412 },
+    { "lat": 47.6050747, "lon": -122.3287001 },
+    { "lat": 47.6050693, "lon": -122.3286633 },
+    { "lat": 47.6050352, "lon": -122.3286332 },
+    { "lat": 47.6052872, "lon": -122.3280266 },
+    { "lat": 47.6053508, "lon": -122.3279957 },
+    { "lat": 47.6054282, "lon": -122.3280297 },
+    { "lat": 47.6058644, "lon": -122.3284114 },
+    { "lat": 47.6055688, "lon": -122.3291412 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1259306633,
+  "bounds": {
+    "minlat": 47.6052860,
+    "minlon": -122.3421702,
+    "maxlat": 47.6055907,
+    "maxlon": -122.3415506
+  },
+  "geometry": [
+    { "lat": 47.6053783, "lon": -122.3419547 },
+    { "lat": 47.6053584, "lon": -122.3420182 },
+    { "lat": 47.6053575, "lon": -122.3420210 },
+    { "lat": 47.6055744, "lon": -122.3421702 },
+    { "lat": 47.6055907, "lon": -122.3421702 },
+    { "lat": 47.6055907, "lon": -122.3419558 },
+    { "lat": 47.6055907, "lon": -122.3417456 },
+    { "lat": 47.6055389, "lon": -122.3416929 },
+    { "lat": 47.6053990, "lon": -122.3415506 },
+    { "lat": 47.6053801, "lon": -122.3415506 },
+    { "lat": 47.6052860, "lon": -122.3415506 },
+    { "lat": 47.6052860, "lon": -122.3419261 },
+    { "lat": 47.6053330, "lon": -122.3419261 },
+    { "lat": 47.6053783, "lon": -122.3419547 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "capacity": "40",
+    "parking": "surface",
+    "surface": "wood"
+  }
+},
+{
+  "type": "way",
+  "id": 1298161051,
+  "bounds": {
+    "minlat": 47.6072174,
+    "minlon": -122.3409695,
+    "maxlat": 47.6076720,
+    "maxlon": -122.3404065
+  },
+  "geometry": [
+    { "lat": 47.6073992, "lon": -122.3404065 },
+    { "lat": 47.6072174, "lon": -122.3408415 },
+    { "lat": 47.6072870, "lon": -122.3409055 },
+    { "lat": 47.6073567, "lon": -122.3409695 },
+    { "lat": 47.6074258, "lon": -122.3408042 },
+    { "lat": 47.6075593, "lon": -122.3409270 },
+    { "lat": 47.6076720, "lon": -122.3406573 },
+    { "lat": 47.6074715, "lon": -122.3404729 },
+    { "lat": 47.6073992, "lon": -122.3404065 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building:levels": "2",
+    "building:part": "yes",
+    "fee": "yes",
+    "parking": "rooftop"
+  }
+},
+{
+  "type": "way",
+  "id": 1334467874,
+  "bounds": {
+    "minlat": 47.6054307,
+    "minlon": -122.3392521,
+    "maxlat": 47.6056629,
+    "maxlon": -122.3387837
+  },
+  "geometry": [
+    { "lat": 47.6054307, "lon": -122.3392498 },
+    { "lat": 47.6054338, "lon": -122.3392157 },
+    { "lat": 47.6056164, "lon": -122.3387837 },
+    { "lat": 47.6056629, "lon": -122.3388292 },
+    { "lat": 47.6054842, "lon": -122.3392521 },
+    { "lat": 47.6054307, "lon": -122.3392498 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "orientation": "diagonal",
+    "parking": "street_side"
+  }
+},
+{
+  "type": "way",
+  "id": 1360832972,
+  "bounds": {
+    "minlat": 47.6158745,
+    "minlon": -122.3421753,
+    "maxlat": 47.6160235,
+    "maxlon": -122.3419392
+  },
+  "geometry": [
+    { "lat": 47.6160235, "lon": -122.3421226 },
+    { "lat": 47.6159151, "lon": -122.3419392 },
+    { "lat": 47.6158745, "lon": -122.3419919 },
+    { "lat": 47.6159830, "lon": -122.3421753 },
+    { "lat": 47.6160235, "lon": -122.3421226 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1360832973,
+  "bounds": {
+    "minlat": 47.6156434,
+    "minlon": -122.3420761,
+    "maxlat": 47.6159151,
+    "maxlon": -122.3416576
+  },
+  "geometry": [
+    { "lat": 47.6159151, "lon": -122.3419392 },
+    { "lat": 47.6157486, "lon": -122.3416576 },
+    { "lat": 47.6156434, "lon": -122.3417944 },
+    { "lat": 47.6158099, "lon": -122.3420761 },
+    { "lat": 47.6158745, "lon": -122.3419919 },
+    { "lat": 47.6159151, "lon": -122.3419392 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1393985709,
+  "bounds": {
+    "minlat": 47.6121767,
+    "minlon": -122.3272183,
+    "maxlat": 47.6123288,
+    "maxlon": -122.3270413
+  },
+  "geometry": [
+    { "lat": 47.6122776, "lon": -122.3271943 },
+    { "lat": 47.6123036, "lon": -122.3272183 },
+    { "lat": 47.6123288, "lon": -122.3271584 },
+    { "lat": 47.6122019, "lon": -122.3270413 },
+    { "lat": 47.6121767, "lon": -122.3271013 },
+    { "lat": 47.6121900, "lon": -122.3271135 },
+    { "lat": 47.6122776, "lon": -122.3271943 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1435711051,
+  "bounds": {
+    "minlat": 47.6152395,
+    "minlon": -122.3428401,
+    "maxlat": 47.6154357,
+    "maxlon": -122.3425450
+  },
+  "geometry": [
+    { "lat": 47.6153412, "lon": -122.3428401 },
+    { "lat": 47.6154357, "lon": -122.3427177 },
+    { "lat": 47.6153340, "lon": -122.3425450 },
+    { "lat": 47.6152395, "lon": -122.3426674 },
+    { "lat": 47.6153412, "lon": -122.3428401 }
+  ],
+  "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1505402230,
+  "bounds": {
+    "minlat": 47.6025423,
+    "minlon": -122.3374725,
+    "maxlat": 47.6029286,
+    "maxlon": -122.3371125
+  },
+  "geometry": [
+    { "lat": 47.6029286, "lon": -122.3374665 },
+    { "lat": 47.6029108, "lon": -122.3374725 },
+    { "lat": 47.6028827, "lon": -122.3374679 },
+    { "lat": 47.6028582, "lon": -122.3374610 },
+    { "lat": 47.6028327, "lon": -122.3374432 },
+    { "lat": 47.6028082, "lon": -122.3374193 },
+    { "lat": 47.6027863, "lon": -122.3373984 },
+    { "lat": 47.6027639, "lon": -122.3373799 },
+    { "lat": 47.6027384, "lon": -122.3373551 },
+    { "lat": 47.6027150, "lon": -122.3373358 },
+    { "lat": 47.6026931, "lon": -122.3373150 },
+    { "lat": 47.6026707, "lon": -122.3372941 },
+    { "lat": 47.6026442, "lon": -122.3372717 },
+    { "lat": 47.6026212, "lon": -122.3372532 },
+    { "lat": 47.6025999, "lon": -122.3372323 },
+    { "lat": 47.6025759, "lon": -122.3372084 },
+    { "lat": 47.6025613, "lon": -122.3371736 },
+    { "lat": 47.6025473, "lon": -122.3371381 },
+    { "lat": 47.6025423, "lon": -122.3371125 },
+    { "lat": 47.6029286, "lon": -122.3374665 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "kiss_ride": "yes",
+    "maxstay": "3 minutes"
+  }
+}
+
+  ]
+}
