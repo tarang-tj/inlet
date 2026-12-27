@@ -4,7 +4,7 @@ Let the destination tell the map where to park.
 
 Map apps already know that a concert hall has "a paid parking garage." What they don't know is *which* garage the hall uses, where cars turn in, and what visitors pay. Inlet lets a business declare its parking arrangement and routes drivers to that facility's car entrance instead of the front door.
 
-**Try the prototype:** https://tarang-tj.github.io/inlet/
+**Try the prototype:** https://tarangj.com/inlet/
 **Read the spec:** [docs/spec.md](docs/spec.md)
 
 | Today | Declared by the venue | Routed to the entrance | Owner setup |
