@@ -34,7 +34,6 @@ a:hover { color: var(--blue-dark); }
 }
 
 .side { padding-top: 8px; }
-.kicker { margin: 0; font-size: 13px; font-weight: 600; color: var(--grey-2); text-transform: uppercase; letter-spacing: 0.06em; }
 .side h1 { margin: 4px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1; }
 .side h2 { margin: 28px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 18px; }
 .side h3 { margin: 14px 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--grey-2); }
@@ -45,8 +44,9 @@ a:hover { color: var(--blue-dark); }
 .status {
   margin: 20px 0 0;
   padding: 10px 12px;
-  border-left: 4px solid var(--yellow);
-  background: #FFFFFF;
+  border: 1px solid #E8C75A;
+  border-radius: 10px;
+  background: #FFFBEA;
   font-size: 14px;
 }
 

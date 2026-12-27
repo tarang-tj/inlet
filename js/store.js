@@ -18,7 +18,14 @@ Inlet.store = (function () {
   function load() {
     try {
       var raw = localStorage.getItem(KEY);
-      return raw ? Object.assign(fresh(), JSON.parse(raw)) : fresh();
+      if (!raw) return fresh();
+      var saved = JSON.parse(raw), base = fresh();
+      // Merge field by field so older or partial saved state cannot break rendering.
+      return Object.assign(base, saved, {
+        draft: Object.assign(base.draft, saved.draft || {}),
+        flags: Array.isArray(saved.flags) ? saved.flags : [],
+        listing: saved.listing && saved.listing.confirmedAt ? Object.assign({}, base.draft, saved.listing) : null
+      });
     } catch (e) {
       return fresh();
     }
@@ -44,15 +51,20 @@ Inlet.store = (function () {
       this.set({ draft: Object.assign({}, state.draft, patch) }, silent);
     },
     publish: function () {
-      var listing = Object.assign({}, state.draft, { confirmedAt: new Date().toISOString() });
-      // Publishing answers any open driver reports.
-      this.set({ listing: listing, flags: [] });
+      var clean = {};
+      Object.keys(state.draft).forEach(function (k) { clean[k] = String(state.draft[k]).trim(); });
+      var listing = Object.assign(clean, { confirmedAt: new Date().toISOString() });
+      // Publishing answers open driver reports, so drivers can report again.
+      this.set({ listing: listing, draft: Object.assign({}, clean), flags: [], answer: null, flagNote: '' });
     },
     addFlag: function (note) {
       var flags = state.flags.concat([{ at: new Date().toISOString(), note: note }]);
       this.set({ flags: flags, answer: 'sent', flagNote: '' });
     },
     reset: function () { state = fresh(); save(); emit(); },
+    // Another tab wrote new state: adopt it.
+    reload: function () { state = load(); emit(); },
+    key: KEY,
     subscribe: function (f) { subs.push(f); }
   };
 })();

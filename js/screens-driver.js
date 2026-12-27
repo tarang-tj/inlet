@@ -30,9 +30,8 @@ Inlet.screens = Inlet.screens || {};
   Inlet.screens.park = function (s) {
     var L = s.listing, body;
     if (L) {
-      body = '<section class="rec"><p class="eyebrow">Recommended by the venue</p>' +
-        '<h2>' + esc(L.facility) + '</h2>' +
-        '<p class="muted">' + esc(ui.relationLabel(L.relation)) + ' · Car entrance on ' + esc(L.entrance) + '</p>' +
+      body = '<section class="rec"><h2>' + esc(L.facility) + '</h2>' +
+        '<p class="muted">Recommended by the venue · ' + esc(ui.relationLabel(L.relation)) + ' · Car entrance on ' + esc(L.entrance) + '</p>' +
         '<p>' + esc(L.terms) + '</p>' + ui.facts(L) + '</section>' +
         '<h3 class="sub">Other options</h3>' +
         '<div class="opt"><strong>Nearby public garages</strong><span>Suggested by the map, not by the venue</span></div>' +

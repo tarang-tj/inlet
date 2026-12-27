@@ -1,5 +1,7 @@
 /* Everything inside the phone screen. */
 .screen h1, .screen h2, .screen h3 { font-family: 'Space Grotesk', sans-serif; }
+/* Headings get programmatic focus on route change; no ring needed there. */
+.screen h1[tabindex="-1"]:focus { outline: none; }
 .screen p { margin: 0; }
 .map { display: block; }
 .pad { padding: 16px 20px 24px; display: flex; flex-direction: column; gap: 12px; }
@@ -7,7 +9,6 @@
 .small { font-size: 12px; }
 .strong { font-weight: 600; }
 .lead { font-size: 17px; font-weight: 600; }
-.eyebrow { font-size: 12px; font-weight: 700; color: var(--blue); text-transform: uppercase; letter-spacing: 0.05em; }
 .sub { margin: 6px 0 0; font-size: 15px; }
 
 /* Top bar */
@@ -109,7 +110,7 @@ input:focus, textarea:focus { border-color: var(--blue); outline: 2px solid #B9C
 .notice { background: #FFF6DB; border: 1px solid #E8C75A; border-radius: 12px; padding: 10px 12px; font-size: 13px; }
 .ok { background: #E7F4EC; border: 1px solid #7BC49A; border-radius: 12px; padding: 10px 12px; font-size: 14px; }
 .error { background: #FDECEC; border: 1px solid #E08A8A; border-radius: 12px; padding: 10px 12px; font-size: 14px; color: #8A1C1C; }
-.alert { background: #FFF6DB; border-left: 4px solid var(--yellow); border-radius: 8px; padding: 10px 12px; font-size: 14px; }
+.alert { background: #FFF6DB; border: 1px solid #E8C75A; border-radius: 12px; padding: 10px 12px; font-size: 14px; }
 .dark { background: var(--asphalt); color: #FFFFFF; border-radius: 16px; padding: 18px; }
 .dark h2 { margin: 0 0 8px; font-size: 20px; line-height: 1.25; }
 .dark p { color: #C9CED6; font-size: 14px; }

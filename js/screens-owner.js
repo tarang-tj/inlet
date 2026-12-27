@@ -24,7 +24,7 @@
     var status = L
       ? '<p class="ok">Live on your listing. Confirmed ' + ui.fmtDate(L.confirmedAt) + '. Reconfirm by ' + ui.fmtDate(ui.addDays(L.confirmedAt, 90)) + '.</p>'
       : '';
-    return '<header class="bar plain"><div><p class="eyebrow">Business profile</p><h1>' + esc(v.name) + '</h1></div></header>' +
+    return '<header class="bar plain"><div><h1>' + esc(v.name) + '</h1><p>Your business profile</p></div></header>' +
       '<div class="pad"><section class="dark">' +
       '<h2>' + (L ? 'Drivers now know where your visitors park.' : 'Drivers can\'t tell where your visitors park.') + '</h2>' +
       '<p>' + (L ? 'They are routed to the ' + esc(L.entrance) + ' car entrance instead of your front door.'
@@ -50,7 +50,11 @@
       field('terms', 'Terms for visitors', '<textarea id="f-terms" data-field="terms" rows="3">' + esc(d.terms) + '</textarea>', d) +
       '<div class="fld"><div class="fld-top"><span class="lbl">Car entrance</span>' + tag('entrance', d.entrance) + '</div>' +
       Inlet.maps.picker(d.entrance) +
-      '<p class="muted small">Click the side of the block where cars turn in. Now: ' + esc(d.entrance) + '.</p></div>' +
+      '<div class="segs" role="group" aria-label="Car entrance side">' + ['2nd Ave', '3rd Ave'].map(function (side) {
+        var on = d.entrance === side;
+        return '<button type="button" class="seg' + (on ? ' on' : '') + '" aria-pressed="' + on + '" data-action="entrance" data-value="' + side + '">' + side + ' side</button>';
+      }).join('') + '</div>' +
+      '</div>' +
       '<div class="two">' +
       field('hours', 'Garage hours', '<input id="f-hours" data-field="hours" type="text" placeholder="e.g. 24 hours" value="' + esc(d.hours) + '">', d) +
       field('height', 'Height limit', '<input id="f-height" data-field="height" type="text" value="' + esc(d.height) + '">', d) +
@@ -64,7 +68,7 @@
   // True when the draft differs from what drivers see now.
   function dirty(s) {
     if (!s.listing) return true;
-    return ['facility', 'relation', 'terms', 'entrance', 'hours', 'height'].some(function (k) { return s.draft[k] !== s.listing[k]; });
+    return ['facility', 'relation', 'terms', 'entrance', 'hours', 'height'].some(function (k) { return String(s.draft[k]).trim() !== s.listing[k]; });
   }
 
   Inlet.screens.review = function (s) {

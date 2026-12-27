@@ -42,7 +42,8 @@ async function layout(page, name) {
 (async () => {
   fs.mkdirSync(SHOTS, { recursive: true });
   const browser = await chromium.launch({ executablePath: CHROME, headless: true });
-  const page = await browser.newPage({ viewport: { width: 1280, height: 960 } });
+  const context = await browser.newContext({ viewport: { width: 1280, height: 960 } });
+  const page = await context.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
   page.on('console', (m) => { if (m.type() === 'error' && !/fonts\.g/.test(m.text())) errors.push(m.text()); });
@@ -115,10 +116,40 @@ async function layout(page, name) {
   await go(page, 'setup');
   const box = await page.locator('[data-action="pick-entrance"]').boundingBox();
   await page.mouse.click(box.x + box.width * 0.9, box.y + box.height / 2);
-  check((await text(page)).includes('Now: 3rd Ave'), 'setup: clicking east side moves entrance to 3rd Ave');
+  check(await page.locator('[data-action="entrance"][data-value="3rd Ave"]').getAttribute('aria-pressed') === 'true', 'setup: clicking east side of the map moves entrance to 3rd Ave');
   await go(page, 'review'); await btn.click();
   await go(page, 'nav');
   check((await text(page)).includes('Turn right into the garage'), 'driver: right turn for a 3rd Ave entrance');
+
+  // 5b. Review fixes: label matches route, drivers can report again, focus kept.
+  check((await page.locator('#screen svg.map').getAttribute('aria-label')).includes('turning right'), 'nav: map label matches the 3rd Ave route');
+  await go(page, 'setup');
+  await page.locator('[data-action="entrance"][data-value="2nd Ave"]').click();
+  check(await page.locator('[data-action="entrance"][data-value="2nd Ave"]').getAttribute('aria-pressed') === 'true', 'setup: entrance side buttons work');
+  check(await page.evaluate(() => document.activeElement.dataset.value === '2nd Ave'), 'setup: focus stays on the pressed button after re-render');
+  await go(page, 'review'); await btn.click();
+  await go(page, 'arrive');
+  check(await page.locator('[data-value="changed"]').count() === 1, 'driver: can report again after the owner reconfirms');
+  await page.locator('[data-value="changed"]').click();
+  check(await page.evaluate(() => document.activeElement.id === 'flag-note'), 'driver: note box gets focus when it appears');
+  await page.evaluate(() => { location.hash = '#/constructor'; });
+  await page.waitForTimeout(100);
+  check(await page.evaluate(() => document.getElementById('screen').dataset.screen === 'place'), 'router: #/constructor falls back to the place card');
+
+  // 5c. Two tabs: an owner publish in one tab shows up in the other.
+  const tab2 = await page.context().newPage();
+  await tab2.goto(URL + '#/place');
+  await go(page, 'setup');
+  await page.locator('#f-terms').fill('Two-tab test rate $30.');
+  await go(page, 'review'); await btn.click();
+  await tab2.waitForFunction(() => document.getElementById('screen').innerText.includes('Two-tab test rate $30.'), null, { timeout: 3000 }).catch(() => {});
+  check((await tab2.locator('#screen').innerText()).includes('Two-tab test rate $30.'), 'two tabs: publish reaches the other tab');
+  await tab2.close();
+
+  // 5d. Corrupt saved state does not blank the phone.
+  await page.evaluate(() => localStorage.setItem('inlet-demo-v1', JSON.stringify({ draft: null, flags: 'x', listing: { facility: 'x' } })));
+  await page.reload();
+  check(await page.locator('#screen h1').count() > 0, 'corrupt saved state still renders');
 
   // 6. Reset returns to today.
   await page.locator('#reset').click();

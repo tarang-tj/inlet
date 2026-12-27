@@ -43,7 +43,7 @@ Inlet.maps = (function () {
   function entranceX(side) { return side === '3rd Ave' ? HALL.x + HALL.w : HALL.x; }
 
   function svg(h, inner, label, extra) {
-    return '<svg class="map" viewBox="0 0 ' + W + ' ' + h + '" width="100%" role="img" aria-label="' + label + '"' + (extra || '') + '>' + inner + '</svg>';
+    return '<svg class="map" viewBox="0 0 ' + W + ' ' + h + '" width="100%" role="img" aria-label="' + Inlet.ui.esc(label) + '"' + (extra || '') + '>' + inner + '</svg>';
   }
 
   function place(listing) {
@@ -65,7 +65,10 @@ Inlet.maps = (function () {
       inner += '<path d="M' + X3 + ' 0 L' + X3 + ' ' + dy + ' L' + (HALL.x + HALL.w + 8) + ' ' + dy + '" fill="none" stroke="#4C8DF6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>' +
         door(HALL.x + HALL.w, dy);
     }
-    return svg(h, inner, listing ? 'Route south on 2nd Ave, turning left into the garage, then a walk to the 3rd Ave doors' : 'Route to the front doors on 3rd Ave');
+    var routeLabel = !listing ? 'Route to the front doors on 3rd Ave'
+      : listing.entrance === '3rd Ave' ? 'Route on 3rd Ave, turning right into the garage, then a walk to the doors'
+        : 'Route south on 2nd Ave, turning left into the garage, then a walk to the 3rd Ave doors';
+    return svg(h, inner, routeLabel);
   }
 
   function walk(listing) {
@@ -78,10 +81,17 @@ Inlet.maps = (function () {
 
   // Clickable map for the owner to set the car entrance side.
   function picker(side) {
-    var h = 168, y = h - 34, x = side === '3rd Ave' ? HALL.x + HALL.w + 16 : HALL.x - 16;
+    var h = 112, y = h / 2 + 15, x = side === '3rd Ave' ? HALL.x + HALL.w + 16 : HALL.x - 16;
     var pin = '<path d="M' + x + ' ' + (y - 34) + 'c-9 0-15 6.5-15 14.5C' + (x - 15) + ' ' + (y - 9) + ' ' + x + ' ' + (y + 4) + ' ' + x + ' ' + (y + 4) + 's15-13 15-23.5C' + (x + 15) + ' ' + (y - 27.5) + ' ' + (x + 9) + ' ' + (y - 34) + ' ' + x + ' ' + (y - 34) + 'z" fill="#1F5FBF"/>' +
       '<circle cx="' + x + '" cy="' + (y - 20) + '" r="5" fill="#FFFFFF"/>';
-    return svg(h, base(h, false) + pin, 'Car entrance pin on ' + side + '. Click the side of the block where cars turn in.', ' data-action="pick-entrance" tabindex="0"');
+    // Compact block: the two avenues and the hall between them, no cross streets.
+    var c = palette(false);
+    var block = '<rect width="' + W + '" height="' + h + '" fill="' + c.bg + '"/>' +
+      '<rect x="' + (X2 - 18) + '" y="0" width="36" height="' + h + '" fill="' + c.road + '"/>' +
+      '<rect x="' + (X3 - 18) + '" y="0" width="36" height="' + h + '" fill="' + c.road + '"/>' +
+      '<rect x="' + HALL.x + '" y="14" width="' + HALL.w + '" height="' + (h - 28) + '" rx="6" fill="' + c.hall + '"/>' +
+      '<text x="' + (HALL.x + HALL.w / 2) + '" y="' + (h / 2 + 4) + '" font-size="13" font-weight="600" fill="' + c.hallText + '" text-anchor="middle">Benaroya Hall</text>';
+    return svg(h, block + pin, 'Car entrance pin on ' + side, ' data-action="pick-entrance"');
   }
 
   return { place: place, nav: nav, walk: walk, picker: picker, W: W, HALL: HALL };
