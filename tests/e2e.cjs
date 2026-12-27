@@ -7,7 +7,7 @@ const fs = require('fs');
 const { chromium } = require(process.env.PW || 'playwright-core');
 
 const ROOT = path.resolve(__dirname, '..');
-const URL = 'file://' + path.join(ROOT, 'index.html');
+const URL = process.env.URL || 'file://' + path.join(ROOT, 'index.html'); // URL=https://tarangj.com/inlet/ tests the live site
 const SHOTS = path.join(ROOT, 'shots');
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 let failures = 0;
