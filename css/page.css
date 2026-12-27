@@ -1,0 +1,118 @@
+/* Page around the phone: plain document column on the left, device on the right. */
+:root {
+  --asphalt: #1C1F24;
+  --blue: #1F5FBF;
+  --blue-dark: #174a96;
+  --yellow: #F2C230;
+  --grey: #4A5260;
+  --grey-2: #5E6673;
+  --line: #E3E6EA;
+  --bg: #F4F5F7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--asphalt);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+}
+
+a { color: var(--blue); }
+a:hover { color: var(--blue-dark); }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) auto;
+  gap: 56px;
+  justify-content: center;
+  align-items: start;
+  padding: 40px 24px;
+}
+
+.side { padding-top: 8px; }
+.kicker { margin: 0; font-size: 13px; font-weight: 600; color: var(--grey-2); text-transform: uppercase; letter-spacing: 0.06em; }
+.side h1 { margin: 4px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1; }
+.side h2 { margin: 28px 0 8px; font-family: 'Space Grotesk', sans-serif; font-size: 18px; }
+.side h3 { margin: 14px 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--grey-2); }
+.pitch { margin: 0; font-size: 16px; color: var(--grey); }
+.steps { padding-left: 20px; margin: 0; }
+.steps li { margin-bottom: 6px; }
+
+.status {
+  margin: 20px 0 0;
+  padding: 10px 12px;
+  border-left: 4px solid var(--yellow);
+  background: #FFFFFF;
+  font-size: 14px;
+}
+
+#screen-list ol { list-style: none; margin: 0; padding: 0; }
+#screen-list a {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--asphalt);
+  font-size: 14px;
+}
+#screen-list a span {
+  width: 22px; height: 22px; border-radius: 6px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--line); font-size: 12px; font-weight: 700;
+}
+#screen-list a:hover { background: #FFFFFF; }
+#screen-list a[aria-current="page"] { background: #FFFFFF; font-weight: 600; }
+#screen-list a[aria-current="page"] span { background: var(--blue); color: #FFFFFF; }
+
+.reset {
+  margin-top: 14px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #C4CAD3;
+  border-radius: 10px;
+  background: #FFFFFF;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.reset:hover { border-color: var(--grey); }
+
+.sources { padding-left: 18px; margin: 0; font-size: 13px; color: var(--grey); }
+.sources li { margin-bottom: 4px; }
+
+.device { position: sticky; top: 24px; }
+.phone {
+  width: 414px;
+  height: 868px;
+  padding: 12px;
+  border-radius: 54px;
+  background: var(--asphalt);
+  box-shadow: 0 24px 60px rgba(28, 31, 36, 0.25);
+}
+.screen {
+  width: 390px;
+  height: 844px;
+  border-radius: 42px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #FFFFFF;
+  position: relative;
+}
+
+/* Narrow screens: the phone becomes the page. */
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; gap: 24px; padding: 16px; }
+  .device { position: static; order: -1; justify-self: center; }
+}
+@media (max-width: 440px) {
+  .layout { padding: 0; }
+  .side { padding: 0 16px 32px; }
+  .phone { width: 100vw; height: auto; padding: 0; border-radius: 0; box-shadow: none; }
+  .screen { width: 100vw; height: 100svh; border-radius: 0; }
+}

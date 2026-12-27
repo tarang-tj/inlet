@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inlet: let the destination tell the map where to park</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/page.css">
+<link rel="stylesheet" href="css/screens.css">
+</head>
+<body>
+<main class="layout">
+  <aside class="side">
+    <p class="kicker">Product prototype</p>
+    <h1>Inlet</h1>
+    <p class="pitch">Let the destination tell the map where to park. A venue declares its parking arrangement, and drivers are routed to that facility's car entrance instead of the front door.</p>
+
+    <h2>Try it end to end</h2>
+    <ol class="steps">
+      <li>Open the <a href="#/place">place card</a> and drive to Benaroya Hall as things are today.</li>
+      <li>Switch to the <a href="#/owner">venue owner</a>, check the prefilled form and publish.</li>
+      <li>Drive it again. Report a change after you park, then see it land on the owner side.</li>
+    </ol>
+
+    <p class="status" id="demo-status" role="status"></p>
+    <nav aria-label="Screens" id="screen-list"></nav>
+    <button type="button" id="reset" class="reset">Reset demo</button>
+
+    <h2>Where the facts come from</h2>
+    <ul class="sources">
+      <li>Garage, entrance, rates, 6'8" height limit: <a href="https://seattlesymphony.org/planyourvisit/directions/park" target="_blank" rel="noopener">Seattle Symphony parking page</a>, read Dec 27, 2026.</li>
+      <li>Today's four parking tags: Benaroya Hall's Google listing, read Dec 26, 2026.</li>
+      <li>2nd Ave is one-way southbound past the hall: OpenStreetMap, checked Dec 27, 2026.</li>
+      <li>Garage hours are not published by the venue, so the owner fills them in. Trip times are simulated from the current clock.</li>
+    </ul>
+  </aside>
+
+  <div class="device" aria-label="Phone preview">
+    <div class="phone">
+      <div class="screen" id="screen" aria-live="polite"></div>
+    </div>
+  </div>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/screens-driver.js"></script>
+<script src="js/screens-owner.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
